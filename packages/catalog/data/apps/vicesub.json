@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "vicesub",
+	"name": "ViceSub",
+	"author": "KeJunMao",
+	"kind": "go",
+	"group": "game",
+	"platforms": [
+		"win"
+	],
+	"url": "https://github.com/KeJunMao/ViceSub",
+	"repo": "KeJunMao/ViceSub",
+	"summary": {
+		"en": "Live bilingual subtitles for GTA VI radio and dialogue",
+		"zh-CN": "GTA VI 电台、歌曲与对白实时双语字幕",
+		"zh-TW": "GTA VI 電台、歌曲與對白即時雙語字幕",
+		"ja": "GTA VI のラジオや会話にリアルタイム二か国語字幕",
+		"ko": "GTA VI 라디오와 대화 실시간 이중 언어 자막"
+	},
+	"description": {
+		"en": "A Windows helper that shows live bilingual subtitles for GTA VI radio, podcasts, songs, police radio and dialogue. It matches game audio locally against a separately downloaded subtitle library, without modifying game files or uploading audio. Written in Go with NSGo.",
+		"zh-CN": "为 GTA VI 的电台、播客、歌曲、警用电台和路人对白显示实时双语字幕的 Windows 桌面助手。在本机将游戏音频与另行下载的字幕库匹配，不修改游戏文件，也不上传音频。用 NSGo 以 Go 编写。",
+		"zh-TW": "為 GTA VI 的電台、Podcast、歌曲、警用無線電和路人對白顯示即時雙語字幕的 Windows 桌面小幫手。在本機將遊戲音訊與另外下載的字幕庫比對，不修改遊戲檔案，也不上傳音訊。以 NSGo 用 Go 撰寫。",
+		"ja": "GTA VI のラジオ、ポッドキャスト、楽曲、警察無線、通行人の会話にリアルタイムで二か国語字幕を表示する Windows 用デスクトップツールです。別途ダウンロードした字幕データとゲーム音声をローカルで照合し、ゲームファイルは変更せず、音声も送信しません。NSGo を使って Go で書かれています。",
+		"ko": "GTA VI의 라디오, 팟캐스트, 노래, 경찰 무전, 행인 대화에 실시간 이중 언어 자막을 띄우는 Windows 데스크톱 도우미입니다. 별도로 내려받은 자막 데이터와 게임 오디오를 로컬에서 대조하며, 게임 파일을 수정하지 않고 오디오를 업로드하지 않습니다. NSGo로 Go에서 작성했습니다."
+	},
+	"icon": {
+		"file": "vicesub.webp"
+	},
+	"screenshot": "vicesub.webp",
+	"added": "2026-12-13T02:34:29Z"
+}
