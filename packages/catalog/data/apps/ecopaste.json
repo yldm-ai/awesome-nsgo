@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "ecopaste",
+	"name": "EcoPaste",
+	"author": "haoch1",
+	"kind": "go",
+	"platforms": [
+		"win"
+	],
+	"group": "system",
+	"url": "https://github.com/haoch1/EcoPaste",
+	"repo": "haoch1/EcoPaste",
+	"summary": {
+		"en": "Windows clipboard manager with full-text search and groups",
+		"zh-CN": "Windows 剪贴板管理器，支持全文检索与分组",
+		"zh-TW": "Windows 剪貼簿管理工具，支援全文檢索與分組",
+		"ja": "全文検索とグループ対応の Windows クリップボード管理",
+		"ko": "전문 검색과 그룹을 지원하는 Windows 클립보드 관리자"
+	},
+	"description": {
+		"en": "A Windows 10 and 11 clipboard manager for text, HTML, RTF, images and file lists, with full-text search, groups, pinned items and plain-text paste. History stays local in SQLite, with per-app exclusions and encrypted backups. Written in Go with NSGo and Win32, ported from ayangweb/EcoPaste.",
+		"zh-CN": "Windows 10/11 剪贴板管理器，采集文本、HTML、RTF、图片和文件列表，支持全文检索、分组、置顶和纯文本粘贴。历史以 SQLite 保存在本机，可按应用排除并加密备份。用 NSGo 与 Win32 以 Go 编写。",
+		"zh-TW": "Windows 10/11 剪貼簿管理工具，擷取文字、HTML、RTF、圖片和檔案清單，支援全文檢索、分組、置頂和純文字貼上。歷史以 SQLite 存在本機，可依應用程式排除並加密備份。以 NSGo 與 Win32 用 Go 撰寫。",
+		"ja": "Windows 用のクリップボード管理ツールで、テキスト、HTML、画像、ファイルリストを記録し、全文検索、グループ、プレーンテキスト貼り付けに対応します。履歴は SQLite でローカルに保存し、アプリ単位の除外と暗号化バックアップも可能です。NSGo と Win32 を使い Go で書かれています。",
+		"ko": "Windows 10/11용 클립보드 관리자로, 텍스트, HTML, RTF, 이미지, 파일 목록을 기록하고 전문 검색, 그룹, 고정, 서식 없는 붙여넣기를 지원합니다. 기록은 SQLite로 로컬에 저장되며 앱별 수집 제외와 암호화 백업을 제공합니다. NSGo와 Win32로 Go에서 작성했습니다."
+	},
+	"icon": {
+		"file": "ecopaste.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "ecopaste.webp",
+	"added": "2026-12-13T02:34:29Z"
+}
