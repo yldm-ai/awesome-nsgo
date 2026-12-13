@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "jimo",
+	"name": "Jimo",
+	"author": "nsgo-dev",
+	"kind": "go",
+	"group": "notes",
+	"platforms": [
+		"mac"
+	],
+	"url": "https://jimo.nsgo.dev/",
+	"repo": "nsgo-dev/jimo",
+	"summary": {
+		"en": "Native Markdown editor for macOS with a command-line tool",
+		"zh-CN": "Mac 原生 Markdown 编辑器，附 CLI",
+		"zh-TW": "Mac 原生 Markdown 編輯器，附 CLI",
+		"ja": "macOS ネイティブの Markdown エディタ、CLI 付き",
+		"ko": "CLI를 갖춘 macOS용 네이티브 Markdown 편집기"
+	},
+	"description": {
+		"en": "A native macOS Markdown editor with inline formatting, a source mode and a focus mode that hides the toolbar and outline. Documents stay in local Markdown files, and the bundled jimo CLI creates, outlines and exports them to HTML. Written in Go with NSGo.",
+		"zh-CN": "macOS 原生 Markdown 编辑器，支持行内格式、源码模式，以及隐藏工具栏和大纲的专注模式。文档就是本地 Markdown 文件，内置 jimo 命令行可新建、列大纲、导出 HTML。用 NSGo 以 Go 编写。",
+		"zh-TW": "macOS 原生 Markdown 編輯器，支援行內格式、原始碼模式，以及隱藏工具列和大綱的專注模式。文件就是本機 Markdown 檔案，內建 jimo 命令列可新建、列出大綱、匯出 HTML。以 NSGo 用 Go 撰寫。",
+		"ja": "macOS 向けのネイティブ Markdown エディタで、インライン書式での編集、ソース表示、ツールバーとアウトラインを隠すフォーカスモードを備えます。文書はローカルの Markdown ファイルのままで、同梱の jimo コマンドで作成、アウトライン表示、HTML 書き出しができます。NSGo を使って Go で書かれています。",
+		"ko": "인라인 서식 편집, 소스 모드, 툴바와 개요를 숨기는 집중 모드를 갖춘 macOS용 네이티브 Markdown 편집기입니다. 문서는 로컬 Markdown 파일로 남으며, 함께 들어 있는 jimo CLI로 문서를 만들고 개요를 보고 HTML로 내보낼 수 있습니다. NSGo로 Go에서 작성했습니다."
+	},
+	"icon": {
+		"file": "jimo.webp"
+	},
+	"screenshot": "jimo.webp",
+	"added": "2026-12-13T02:34:29Z"
+}
