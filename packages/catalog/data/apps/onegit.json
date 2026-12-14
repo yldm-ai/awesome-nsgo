@@ -2,7 +2,7 @@
 	"$schema": "../schema/app.schema.json",
 	"slug": "onegit",
 	"name": "Onegit",
-	"author": "oneo-me",
+	"author": "nsgo-dev",
 	"kind": "go",
 	"group": "dev",
 	"platforms": [
@@ -10,8 +10,8 @@
 		"win",
 		"linux"
 	],
-	"url": "https://github.com/oneo-me/onegit",
-	"repo": "oneo-me/onegit",
+	"url": "https://github.com/nsgo-dev/nsgo-onegit",
+	"repo": "nsgo-dev/nsgo-onegit",
 	"summary": {
 		"en": "A worktree-centered Git client that gathers many repositories in one window.",
 		"zh-CN": "以工作树为中心的 Git 客户端，在一个窗口中管理多个仓库。",
