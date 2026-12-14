@@ -2,7 +2,7 @@
 	"$schema": "../schema/app.schema.json",
 	"slug": "agio",
 	"name": "Agio",
-	"author": "oneo-me",
+	"author": "nsgo-dev",
 	"kind": "go",
 	"group": "agents",
 	"platforms": [
@@ -10,8 +10,8 @@
 		"win",
 		"linux"
 	],
-	"url": "https://oneo-me.github.io/nsgo-agio/",
-	"repo": "oneo-me/nsgo-agio",
+	"url": "https://nsgo-dev.github.io/nsgo-agio/",
+	"repo": "nsgo-dev/nsgo-agio",
 	"summary": {
 		"en": "Desktop app that runs coding agents such as Codex, Claude Code and pi in tasks grouped by project.",
 		"zh-CN": "按项目分任务运行 Codex、Claude Code、pi 等编程智能体的桌面应用。",
