@@ -27,9 +27,6 @@
 	"icon": {
 		"file": "dingfy.webp"
 	},
-	"provisional": [
-		"icon"
-	],
 	"screenshot": "dingfy.webp",
 	"added": "2026-12-03T02:40:10Z"
 }
