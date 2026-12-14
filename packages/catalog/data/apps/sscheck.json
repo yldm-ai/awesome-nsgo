@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "sscheck",
+	"name": "sscheck",
+	"author": "statoon54",
+	"kind": "go",
+	"group": "dev",
+	"platforms": [
+		"mac",
+		"win",
+		"linux"
+	],
+	"url": "https://github.com/statoon54/sscheck",
+	"repo": "statoon54/sscheck",
+	"summary": {
+		"en": "Scans websites' HTTP security headers and grades them",
+		"zh-CN": "扫描网站 HTTP 安全标头并评分",
+		"zh-TW": "掃描網站 HTTP 安全標頭並評分",
+		"ja": "Web サイトの HTTP セキュリティヘッダーを検査して採点",
+		"ko": "웹사이트 HTTP 보안 헤더를 검사하고 등급을 매김"
+	},
+	"description": {
+		"en": "Scans a list of web servers' HTTP security headers and scores each site A+ to F with Mozilla Observatory's rules, with a summary screen and Excel export. The desktop GUI is written in Go with NSGo; the sscheck command line tool it shares a config file with is separate Go code.",
+		"zh-CN": "扫描一批网站的 HTTP 安全标头，按 Mozilla Observatory 规则评出 A+ 到 F 等级，可导出 Excel。桌面 GUI 用 NSGo 以 Go 编写，sscheck 命令行工具另以 Go 实现。",
+		"zh-TW": "掃描一批網站的 HTTP 安全標頭，依 Mozilla Observatory 規則評出 A+ 到 F 等級，可匯出 Excel。桌面 GUI 以 NSGo 用 Go 撰寫，sscheck 命令列工具另以 Go 實作。",
+		"ja": "複数の Web サイトの HTTP セキュリティヘッダーを検査し、Mozilla Observatory の基準で A+ から F まで採点します。集計画面と Excel 出力も備えます。デスクトップ GUI は NSGo を使って Go で書かれ、設定ファイルを共有する sscheck コマンドラインツールは別の Go プログラムです。",
+		"ko": "여러 웹사이트의 HTTP 보안 헤더를 검사하고 Mozilla Observatory 규칙에 따라 A+부터 F까지 등급을 매기며, 요약 화면과 Excel 내보내기를 제공합니다. 데스크톱 GUI는 NSGo로 Go에서 작성했고, 설정 파일을 함께 쓰는 sscheck 명령줄 도구는 별도의 Go 프로그램입니다."
+	},
+	"icon": {
+		"file": "sscheck.webp"
+	},
+	"screenshot": "sscheck.webp",
+	"added": "2026-12-14T02:36:14Z"
+}
