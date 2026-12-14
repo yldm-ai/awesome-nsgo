@@ -2,7 +2,7 @@
 	"$schema": "../schema/app.schema.json",
 	"slug": "scenra",
 	"name": "Scenra",
-	"author": "oneo-me",
+	"author": "nsgo-dev",
 	"kind": "go",
 	"group": "ai",
 	"platforms": [
@@ -10,8 +10,8 @@
 		"win",
 		"linux"
 	],
-	"url": "https://oneo-me.github.io/nsgo-scenra/",
-	"repo": "oneo-me/nsgo-scenra",
+	"url": "https://nsgo-dev.github.io/nsgo-scenra/",
+	"repo": "nsgo-dev/nsgo-scenra",
 	"summary": {
 		"en": "Designs an app's screens and flow charts by chatting with an AI assistant, saved as plain-text .scenra files.",
 		"zh-CN": "与 AI 助手对话来设计应用界面和流程图，保存为纯文本 .scenra 文件。",
