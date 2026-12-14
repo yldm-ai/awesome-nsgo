@@ -2,15 +2,15 @@
 	"$schema": "../schema/app.schema.json",
 	"slug": "spruce",
 	"name": "Spruce",
-	"author": "yldm-tech",
+	"author": "nsgo-dev",
 	"kind": "go",
 	"group": "system",
 	"platforms": [
 		"mac",
 		"win"
 	],
-	"url": "https://github.com/yldm-tech/spruce",
-	"repo": "yldm-tech/spruce",
+	"url": "https://github.com/nsgo-dev/spruce-app",
+	"repo": "nsgo-dev/spruce-app",
 	"summary": {
 		"en": "Disk cleaner for macOS and Windows that explains what it would remove and whether it can be undone.",
 		"zh-CN": "macOS 和 Windows 磁盘清理工具，先说明删什么、为什么、能否撤销。",
