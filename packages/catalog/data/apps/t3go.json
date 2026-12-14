@@ -11,8 +11,8 @@
 		"web"
 	],
 	"group": "agents",
-	"url": "https://github.com/tk103331/t3go",
-	"repo": "tk103331/t3go",
+	"url": "https://github.com/tk103331/roam",
+	"repo": "tk103331/roam",
 	"summary": {
 		"en": "Native client for T3Go, a Go rewrite of the T3 Code server, for running Claude Code, Codex and OpenCode.",
 		"zh-CN": "T3Go 原生客户端，用于运行 Claude Code、Codex、OpenCode。",
