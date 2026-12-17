@@ -34,7 +34,7 @@ permissions:
 
 jobs:
   discover:
-    if: github.repository == 'yldm-tech/awesome-nsgo'
+    if: github.repository == 'yldm-ai/awesome-nsgo'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
