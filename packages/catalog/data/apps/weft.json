@@ -1,0 +1,37 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "weft",
+	"name": "Weft",
+	"author": "nsgo-dev",
+	"kind": "go",
+	"group": "agents",
+	"platforms": [
+		"mac",
+		"win",
+		"linux",
+		"ios",
+		"android",
+		"web"
+	],
+	"url": "https://github.com/nsgo-dev/weft-app",
+	"repo": "nsgo-dev/weft-app",
+	"summary": {
+		"en": "Persistent terminal multiplexer with AI agent status",
+		"zh-CN": "常驻终端复用器，显示 AI 编程代理状态",
+		"zh-TW": "常駐終端機多工器，顯示 AI 程式代理狀態",
+		"ja": "常駐型ターミナルマルチプレクサ。AI エージェントの状態を表示",
+		"ko": "상주형 터미널 멀티플렉서, AI 에이전트 상태 표시"
+	},
+	"description": {
+		"en": "A terminal multiplexer whose background weft server keeps shells, tabs and splits alive when clients close, with live status and a prompt queue for Claude Code, Codex CLI and Gemini CLI. Mobile and web clients connect to a server elsewhere. Written in Go with NSGo.",
+		"zh-CN": "终端复用器，shell、标签页和分屏由后台 weft 服务端持有，关闭客户端也不会中断，并实时显示 Claude Code 等编程代理的状态。移动端和网页端连接别处的服务端。用 NSGo 以 Go 编写。",
+		"zh-TW": "終端機多工器，shell、分頁和分割窗格由背景的 weft 伺服器持有，關閉用戶端也不會中斷，並即時顯示 Claude Code 等程式代理的狀態。行動版和網頁版會連線到他處的伺服器。以 NSGo 用 Go 撰寫。",
+		"ja": "バックグラウンドの weft サーバーがシェル、タブ、分割ペインを保持し、クライアントを閉じても止まらないターミナルマルチプレクサです。Claude Code などの AI エージェントの状態も表示します。モバイル版と Web 版は別の場所で動くサーバーに接続します。NSGo を使って Go で書かれています。",
+		"ko": "백그라운드 weft 서버가 셸, 탭, 분할 창을 유지해 클라이언트를 닫아도 멈추지 않는 터미널 멀티플렉서로, Claude Code 등 코딩 에이전트의 상태를 실시간으로 보여 줍니다. 모바일과 웹 클라이언트는 다른 곳에서 실행 중인 서버에 연결합니다. NSGo로 Go에서 작성했습니다."
+	},
+	"icon": {
+		"file": "weft.webp"
+	},
+	"screenshot": "weft.webp",
+	"added": "2026-12-22T10:08:20Z"
+}
