@@ -1,0 +1,24 @@
+{
+	"$schema": "../schema/plugin.schema.json",
+	"slug": "klinechart-nsgo",
+	"name": "KLineChart-nsgo",
+	"mark": "KL",
+	"official": false,
+	"surface": "go",
+	"import": "github.com/shenjing023/KLineChart-nsgo",
+	"tags": [
+		"chart",
+		"finance",
+		"candlestick",
+		"canvas"
+	],
+	"docs": "https://github.com/shenjing023/KLineChart-nsgo",
+	"summary": {
+		"en": "Native candlestick (K-line) chart component for NSGo apps in Go, modeled on KLineChart's architecture without a WebView: indicators such as MACD, RSI and BOLL, seven drawing tools, and live bar updates. Includes a desktop workstation example that reads CSV history.",
+		"zh-CN": "面向 Go 编写的 NSGo 应用的原生 K 线图组件，参考 KLineChart 架构，不使用 WebView。支持 MACD、RSI、BOLL 等指标、七种画线工具和实时 K 线更新，附带可读取 CSV 历史的桌面工作台示例。",
+		"zh-TW": "供 Go 撰寫的 NSGo 應用程式使用的原生 K 線圖元件，參考 KLineChart 架構，不使用 WebView。支援 MACD、RSI、BOLL 等指標、七種畫線工具與即時 K 線更新，並附可讀取 CSV 歷史資料的桌面工作台範例。",
+		"ja": "NSGo の Go アプリ向けのネイティブなローソク足（K 線）チャートコンポーネントです。KLineChart の設計を参考にし、WebView を使いません。MACD、RSI、BOLL などの指標、7 種類の描画ツール、リアルタイムの足の更新に対応します。CSV の履歴を読み込めるデスクトップ用ワークステーションのサンプルも付いています。",
+		"ko": "NSGo Go 앱용 네이티브 캔들스틱(K선) 차트 컴포넌트로, KLineChart의 구조를 참고했으며 WebView를 쓰지 않습니다. MACD, RSI, BOLL 등의 지표, 7가지 그리기 도구, 실시간 봉 업데이트를 지원합니다. CSV 기록을 불러오는 데스크톱 워크스테이션 예제도 들어 있습니다."
+	},
+	"added": "2026-12-22T10:08:20Z"
+}
