@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "aether",
+	"name": "Aether",
+	"author": "nsgo-dev",
+	"kind": "go",
+	"group": "game",
+	"platforms": [
+		"win",
+		"linux",
+		"android",
+		"web"
+	],
+	"url": "https://github.com/nsgo-dev/aether-game",
+	"repo": "nsgo-dev/aether-game",
+	"summary": {
+		"en": "Cel-shaded 3D MMORPG with dungeons, raids and guilds",
+		"zh-CN": "卡通渲染的 3D 地下城 MMORPG",
+		"zh-TW": "卡通渲染的 3D 地下城 MMORPG",
+		"ja": "セルシェーディングの 3D ダンジョン MMORPG",
+		"ko": "카툰 렌더링 3D 던전 MMORPG, 레이드·길드"
+	},
+	"description": {
+		"en": "A cel-shaded 3D dungeon MMORPG with an open world, three classes, dungeons, raids and guilds. Solo play runs the server simulation in-process, and multiplayer joins a dedicated server built separately. The client is written in Go with NSGo and NSGo Game.",
+		"zh-CN": "卡通渲染的 3D 地下城 MMORPG，有开放世界、三个职业、副本、团本和公会。单人游玩时在进程内运行服务端模拟，多人联机则连接另行构建的专用服务器。客户端用 NSGo 和 NSGo Game 以 Go 编写。",
+		"zh-TW": "卡通渲染的 3D 地下城 MMORPG，有開放世界、三種職業、地城、團隊副本和公會。單人遊玩時在程序內執行伺服器模擬，多人連線則連到另外建置的專用伺服器。用戶端以 NSGo 和 NSGo Game 用 Go 撰寫。",
+		"ja": "セルシェーディングの 3D ダンジョン MMORPG で、オープンワールド、3 つのクラス、ダンジョン、レイド、ギルドを備えます。ソロではサーバーのシミュレーションをプロセス内で動かし、マルチプレイでは別にビルドする専用サーバーに接続します。クライアントは NSGo と NSGo Game を使って Go で書かれています。",
+		"ko": "카툰 렌더링 3D 던전 MMORPG로 오픈 월드, 세 가지 직업, 던전, 레이드, 길드를 갖췄습니다. 혼자 할 때는 서버 시뮬레이션을 프로세스 안에서 돌리고, 멀티플레이는 따로 빌드하는 전용 서버에 접속합니다. 클라이언트는 NSGo와 NSGo Game으로 Go에서 작성했습니다."
+	},
+	"icon": {
+		"file": "aether.webp"
+	},
+	"screenshot": "aether.webp",
+	"added": "2026-12-23T08:52:34Z"
+}
