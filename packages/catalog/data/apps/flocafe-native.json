@@ -1,0 +1,38 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "flocafe-native",
+	"name": "flocafe-native",
+	"author": "carvalab",
+	"kind": "tsx",
+	"platforms": [
+		"mac",
+		"win",
+		"linux",
+		"web"
+	],
+	"group": "system",
+	"url": "https://carvalab.github.io/flocafe-native/",
+	"repo": "carvalab/flocafe-native",
+	"summary": {
+		"en": "Experimental native rewrite of FloCafe restaurant POS",
+		"zh-CN": "FloCafe 餐厅 POS 的原生重写实验",
+		"zh-TW": "FloCafe 餐廳 POS 的原生改寫實驗",
+		"ja": "FloCafe 飲食店 POS のネイティブ版試作",
+		"ko": "FloCafe 식당 POS의 네이티브 재작성 실험"
+	},
+	"description": {
+		"en": "An experimental rewrite of the FloCafe restaurant POS that reads and writes FloCafe's SQLite database, so the same flo.db opens in both. One binary is the POS, kitchen display, waiter app and LAN hub, and the kitchen display also runs in a browser. Written in TSX with NSGo.",
+		"zh-CN": "FloCafe 餐厅收银系统的实验性重写，直接读写 FloCafe 的 flo.db。一个程序兼作收银台、厨房显示屏、服务员应用和局域网中枢，厨房显示屏也可在浏览器运行。用 NSGo 以 TSX 编写。",
+		"zh-TW": "FloCafe 餐廳 POS 的實驗性改寫，直接讀寫 FloCafe 的 flo.db。一個程式兼作收銀台、廚房顯示器、服務生 App 與區域網路中樞，廚房顯示器也可在瀏覽器執行。以 NSGo 用 TSX 撰寫。",
+		"ja": "FloCafe の飲食店向け POS を作り直した実験版で、FloCafe と同じ SQLite の flo.db を読み書きします。一つのバイナリが POS、キッチンディスプレイ、ホール係用アプリ、LAN ハブを兼ね、キッチンディスプレイはブラウザでも動きます。NSGo を使って TSX で書かれています。",
+		"ko": "FloCafe 식당 POS를 다시 만든 실험판으로, FloCafe와 같은 SQLite 파일 flo.db를 그대로 읽고 씁니다. 바이너리 하나가 POS, 주방 디스플레이, 서빙 직원용 앱, LAN 허브를 겸하며, 주방 디스플레이는 브라우저에서도 동작합니다. NSGo로 TSX에서 작성했습니다."
+	},
+	"icon": {
+		"file": "flocafe-native.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "flocafe-native.webp",
+	"added": "2026-12-23T08:52:34Z"
+}
