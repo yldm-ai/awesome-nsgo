@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "larder",
+	"name": "Larder",
+	"author": "wyl001",
+	"kind": "go",
+	"group": "system",
+	"platforms": [
+		"mac"
+	],
+	"url": "https://github.com/wyl001/nsgo-larder",
+	"repo": "wyl001/nsgo-larder",
+	"summary": {
+		"en": "Local-first library for files, links, Git repos and media",
+		"zh-CN": "本地优先的资源库，收藏文件、网页、仓库与媒体",
+		"zh-TW": "本地優先的資源庫，收藏檔案、網頁、儲存庫與媒體",
+		"ja": "ファイルや Web ページ、Git リポジトリを集めるローカルライブラリ",
+		"ko": "파일, 웹 페이지, Git 저장소를 모으는 로컬 우선 자료 보관함"
+	},
+	"description": {
+		"en": "An NSGo version of Larder, a local-first desktop library that stores references to files, folders, web pages, Git repos, images and videos, without copying them, and finds them from one search box. It adds collections, tags, a recycle bin, backup and JSON/CSV export, plus quick capture and quick search windows opened with global shortcuts. Written in Go with NSGo.",
+		"zh-CN": "Larder 的 NSGo 版本，一个本地优先的桌面资源库：只记录文件、文件夹、网页、Git 仓库、图片和视频的路径与元数据，不复制原文件，用一个搜索框就能找回。支持集合、标签、回收站、备份以及 JSON/CSV 导出，并提供可用全局快捷键唤起的快速收藏与快速搜索窗口。用 NSGo 以 Go 编写。",
+		"zh-TW": "Larder 的 NSGo 版本，一個本地優先的桌面資源庫：只記錄檔案、資料夾、網頁、Git 儲存庫、圖片和影片的路徑與中繼資料，不複製原始檔案，用一個搜尋框就能找回。支援集合、標籤、資源回收筒、備份以及 JSON/CSV 匯出，並提供可用全域快速鍵叫出的快速收藏與快速搜尋視窗。以 NSGo 用 Go 撰寫。",
+		"ja": "Larder の NSGo 版で、ローカルファーストのデスクトップ資源ライブラリです。ファイル、フォルダー、Web ページ、Git リポジトリ、画像、動画をコピーせずにパスとメタデータだけ記録し、ひとつの検索ボックスで探し出せます。コレクション、タグ、ゴミ箱、バックアップ、JSON/CSV 書き出しに対応し、グローバルショートカットで開くクイック収集とクイック検索のウィンドウを備えます。NSGo を使って Go で書かれています。",
+		"ko": "Larder의 NSGo 버전으로, 로컬 우선 데스크톱 자료 보관함입니다. 파일, 폴더, 웹 페이지, Git 저장소, 이미지, 동영상을 복사하지 않고 경로와 메타데이터만 기록하며, 검색창 하나로 다시 찾을 수 있습니다. 컬렉션, 태그, 휴지통, 백업, JSON/CSV 내보내기를 지원하고, 전역 단축키로 여는 빠른 수집 창과 빠른 검색 창을 제공합니다. NSGo로 Go에서 작성했습니다."
+	},
+	"icon": {
+		"file": "larder.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "larder.webp",
+	"added": "2026-12-24T08:57:14Z"
+}
