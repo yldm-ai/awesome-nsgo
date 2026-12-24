@@ -1,0 +1,33 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "packsmith",
+	"name": "Packsmith",
+	"author": "nsgo-dev",
+	"kind": "go",
+	"group": "game",
+	"platforms": [
+		"mac",
+		"win"
+	],
+	"url": "https://github.com/nsgo-dev/packsmith",
+	"repo": "nsgo-dev/packsmith",
+	"summary": {
+		"en": "Addon manager with ready-made packs for WoW Forever",
+		"zh-CN": "WoW Forever 插件管理器，一键安装插件包",
+		"zh-TW": "WoW Forever 插件管理器，一鍵安裝插件包",
+		"ja": "WoW Forever 用アドオン管理。既製パックを一度に導入",
+		"ko": "WoW Forever 애드온 관리자, 완성된 팩을 한 번에 설치"
+	},
+	"description": {
+		"en": "Installs one of 17 ready-made addon packs for World of Warcraft Forever in one step, or single addons from a library of 223. It updates everything at once, pins or rolls back versions, undoes the last change and shares your own packs as a code or a file. Written in Go with NSGo for macOS and Windows; there is no release yet, and the Windows build has not been run on Windows.",
+		"zh-CN": "一键安装 17 套现成的魔兽世界 Forever 插件包，也可以从 223 个插件的库中单独挑选。支持全部一起更新、锁定或回退版本、撤销上一次改动，还能把自己的插件存成插件包，以代码或文件分享。用 NSGo 以 Go 编写，面向 macOS 和 Windows；目前还没有发布版本，Windows 版也尚未在 Windows 上运行过。",
+		"zh-TW": "一鍵安裝 17 套現成的魔獸世界 Forever 插件包，也可以從 223 個插件的庫中單獨挑選。支援全部一起更新、鎖定或回復版本、復原上一次變更，還能把自己的插件存成插件包，以代碼或檔案分享。以 NSGo 用 Go 撰寫，支援 macOS 與 Windows；目前還沒有正式發行版，Windows 版也尚未在 Windows 上執行過。",
+		"ja": "World of Warcraft Forever 向けに、17 種類の既製アドオンパックをワンステップで導入でき、223 個のアドオンを揃えたライブラリから個別に選ぶこともできます。まとめて更新、バージョンの固定や巻き戻し、直前の変更の取り消しに対応し、自分の構成をパックとして保存してコードやファイルで共有できます。NSGo を使って Go で書かれた macOS・Windows 向けアプリです。まだリリースはなく、Windows 版は Windows 上で動作確認されていません。",
+		"ko": "World of Warcraft Forever용으로 미리 구성된 애드온 팩 17개 중 하나를 한 번에 설치하거나, 애드온 223개가 있는 라이브러리에서 하나씩 고를 수 있습니다. 한꺼번에 업데이트하고, 버전을 고정하거나 되돌리고, 마지막 변경을 취소할 수 있으며, 직접 만든 팩을 코드나 파일로 공유할 수 있습니다. NSGo로 Go에서 작성한 macOS·Windows용 앱입니다. 아직 릴리스는 없고, Windows 버전은 Windows에서 실행해 본 적이 없습니다."
+	},
+	"icon": {
+		"file": "packsmith.webp"
+	},
+	"screenshot": "packsmith.webp",
+	"added": "2026-12-24T08:57:14Z"
+}
