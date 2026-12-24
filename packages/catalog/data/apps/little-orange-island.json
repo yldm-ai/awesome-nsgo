@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "little-orange-island",
+	"name": "Little Orange Island",
+	"author": "nsgo-dev",
+	"kind": "go",
+	"platforms": [
+		"mac",
+		"win",
+		"linux",
+		"web"
+	],
+	"group": "game",
+	"url": "https://catgame.nsgo.games/",
+	"repo": "nsgo-dev/catgame",
+	"summary": {
+		"en": "3D cat adventure: explore an island and help neighbors",
+		"zh-CN": "探索海岛、帮助邻居的 3D 猫咪冒险游戏",
+		"zh-TW": "探索島嶼、幫助鄰居的 3D 貓咪冒險遊戲",
+		"ja": "島を探検し住人を手伝う 3D の猫アドベンチャー",
+		"ko": "섬을 탐험하며 이웃을 돕는 3D 고양이 모험"
+	},
+	"description": {
+		"en": "A 3D cat adventure: pick one of 60 cat looks, explore an island that changes with the weather and time of day, help neighbors and decorate your courtyard. The game is in Simplified Chinese and also plays in the browser. Written in Go with NSGo.",
+		"zh-CN": "3D 猫咪冒险游戏：从 60 种外观中选一只猫，探索随天气和昼夜变化的海岛，帮助邻居，装饰自己的庭院。游戏为简体中文，也可在浏览器中游玩。用 NSGo 以 Go 编写。",
+		"zh-TW": "3D 貓咪冒險遊戲：從 60 種外觀中挑一隻貓，探索隨天氣與晝夜變化的島嶼，幫助鄰居、布置自己的庭院。遊戲為簡體中文，也能在瀏覽器中遊玩。以 NSGo 用 Go 撰寫。",
+		"ja": "60 種類の見た目から猫を選び、天気や時間帯で姿を変える島を探検して、住人を手伝ったり庭を飾ったりする 3D アドベンチャーです。ゲームは簡体字中国語で、ブラウザでも遊べます。NSGo を使って Go で書かれています。",
+		"ko": "60가지 외형 중에서 고양이를 골라 날씨와 시간대에 따라 바뀌는 섬을 탐험하고, 이웃을 돕고 마당을 꾸미는 3D 모험 게임입니다. 게임은 중국어 간체로 되어 있으며 브라우저에서도 즐길 수 있습니다. NSGo로 Go에서 작성했습니다."
+	},
+	"icon": {
+		"file": "little-orange-island.webp"
+	},
+	"screenshot": "little-orange-island.webp",
+	"added": "2026-12-23T08:52:34Z"
+}
