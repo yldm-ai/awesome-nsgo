@@ -3,13 +3,12 @@
 	"slug": "rover",
 	"name": "Rover",
 	"author": "roverlab",
-	"kind": "go",
+	"kind": "tsx",
 	"group": "network",
 	"platforms": [
 		"mac",
 		"win",
-		"linux",
-		"web"
+		"linux"
 	],
 	"url": "https://github.com/roverlab/rover",
 	"repo": "roverlab/rover",
