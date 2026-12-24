@@ -2,13 +2,17 @@
 	"$schema": "../schema/app.schema.json",
 	"slug": "kando",
 	"name": "Kando",
-	"author": "yldm-tech",
+	"author": "yldm-ai",
 	"kind": "go",
-	"platforms": ["mac", "win", "linux"],
+	"platforms": [
+		"mac",
+		"win",
+		"linux"
+	],
 	"category": "EducationalApplication",
 	"group": "media",
-	"url": "https://github.com/yldm-tech/Kando",
-	"repo": "yldm-tech/Kando",
+	"url": "https://github.com/yldm-ai/kando",
+	"repo": "yldm-ai/kando",
 	"summary": {
 		"en": "Learn a language from videos with subtitles transcribed on your computer and translated by AI.",
 		"zh-CN": "看外语视频学语言：本机转写语音，AI 翻译成双语字幕。",
