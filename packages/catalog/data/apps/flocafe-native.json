@@ -10,6 +10,7 @@
 		"linux",
 		"web"
 	],
+	"category": "BusinessApplication",
 	"group": "system",
 	"url": "https://carvalab.github.io/flocafe-native/",
 	"repo": "carvalab/flocafe-native",
