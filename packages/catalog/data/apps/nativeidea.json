@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "nativeidea",
+	"name": "NativeIDEA",
+	"author": "nativeidea-dev",
+	"kind": "go",
+	"group": "dev",
+	"category": "DeveloperApplication",
+	"platforms": [
+		"mac",
+		"win",
+		"linux"
+	],
+	"url": "https://nativeidea-dev.github.io/",
+	"repo": "nativeidea-dev/nativeidea",
+	"summary": {
+		"en": "Fast, low-memory native desktop IDE built in pure Go & NSGo",
+		"zh-CN": "基于纯 Go 与 NSGo 的低内存原生桌面 IDE",
+		"zh-TW": "基於純 Go 與 NSGo 的低記憶體原生桌面 IDE",
+		"ja": "純 Go と NSGo で構築された高速・省メモリなネイティブデスクトップ IDE",
+		"ko": "순수 Go와 NSGo로 만든 빠르고 가벼운 네이티브 데스크톱 IDE"
+	},
+	"description": {
+		"en": "Cross-platform native desktop IDE with an in-process Go backend (CGO_ENABLED=0) and zero Electron, WebView, or JVM. Features the Islands Light & Dark workbench, bundled Tree-sitter highlighting (60+ file types), multi-language LSP/DAP, Git workflows with three-way merge, remote SSH via nativeidea-server, and Ed25519-signed native plugins over the nativeext v1 C-ABI for macOS, Windows, and Linux.",
+		"zh-CN": "跨平台原生桌面 IDE，内置进程内 Go 后端（CGO_ENABLED=0），无 Electron、无 WebView、无 JVM。提供 Islands 深浅色工作台、60+ 文件类型 Tree-sitter 语法高亮、多语言 LSP/DAP、Git 与三方合并、基于 nativeidea-server 的 SSH 远程开发，以及基于 nativeext v1 C-ABI 与 Ed25519 签名的原生插件生态，支持 macOS、Windows 与 Linux。",
+		"zh-TW": "跨平台原生桌面 IDE，內建行程內 Go 後端（CGO_ENABLED=0），無 Electron、無 WebView、無 JVM。提供 Islands 深淺色工作台、60+ 檔案類型 Tree-sitter 語法突顯、多語言 LSP/DAP、Git 與三方合併、基於 nativeidea-server 的 SSH 遠端開發，以及基於 nativeext v1 C-ABI 與 Ed25519 簽章的原生外掛生態，支援 macOS、Windows 與 Linux。",
+		"ja": "インプロセス Go バックエンド（CGO_ENABLED=0）を備え、Electron・WebView・JVM を使用しないクロスプラットフォームのネイティブデスクトップ IDE です。Islands のライト/ダークワークベンチ、60+ ファイル形式の Tree-sitter ハイライト、多言語 LSP/DAP、3-way マージ付き Git、nativeidea-server による SSH リモート開発、nativeext v1 C-ABI と Ed25519 署名によるネイティブプラグインに対応しています。",
+		"ko": "인프로세스 Go 백엔드(CGO_ENABLED=0)를 내장하고 Electron, WebView, JVM을 사용하지 않는 크로스 플랫폼 네이티브 데스크톱 IDE입니다. Islands 라이트/다크 워크벤치, 60+ 파일 형식의 Tree-sitter 하이라이팅, 다국어 LSP/DAP, 3-way 병합을 포함한 Git 워크플로, nativeidea-server 기반 SSH 원격 개발, nativeext v1 C-ABI 및 Ed25519 서명 네이티브 플러그인을 지원합니다."
+	},
+	"added": "2026-12-24T06:12:00Z",
+	"icon": {
+		"file": "nativeidea.webp"
+	},
+	"screenshot": "nativeidea.webp"
+}
