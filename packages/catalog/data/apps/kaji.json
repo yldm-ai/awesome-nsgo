@@ -8,7 +8,6 @@
 	"platforms": [
 		"mac",
 		"win",
-		"linux",
 		"ios",
 		"android",
 		"web"
