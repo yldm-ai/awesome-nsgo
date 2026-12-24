@@ -1,0 +1,25 @@
+{
+	"$schema": "../schema/ai.schema.json",
+	"slug": "edu-game-harness",
+	"name": "NSGo 教学游戏 Harness",
+	"author": "HycJack",
+	"summary": {
+		"en": "A harness that helps AI coding agents turn a learning goal into a rule-driven NSGo teaching game: nine edu-* skills, AGENTS.md, and an edu CLI that scaffolds a game and checks it with deterministic gates and playability suites, plus two example games on Chinese characters and fractions.",
+		"zh-CN": "帮助 AI 编码智能体把学习目标做成规则驱动的 NSGo 教学游戏的工具集：九个 edu-* 技能、AGENTS.md，以及能生成骨架并用确定性门和可玩性套件验证的 edu CLI，另附汉字结构与通分两个示例游戏。",
+		"zh-TW": "協助 AI 程式設計代理把學習目標做成規則驅動的 NSGo 教學遊戲的工具組：九個 edu-* 技能、AGENTS.md，以及能產生骨架並以確定性關卡與可玩性套件驗證的 edu CLI，另附漢字結構與通分兩個範例遊戲。",
+		"ja": "AI コーディングエージェントが学習目標をルール駆動の NSGo 教育ゲームにするためのハーネス。edu-* スキル 9 種、AGENTS.md、ゲームを生成して決定的なゲートとプレイアビリティ検査で確かめる edu CLI に、漢字と分数を扱う 2 本のサンプルゲームが付きます。",
+		"ko": "AI 코딩 에이전트가 학습 목표를 규칙 기반 NSGo 교육 게임으로 만들도록 돕는 하네스입니다. edu-* 스킬 9종, AGENTS.md, 게임 뼈대를 만들고 결정적 게이트와 플레이 가능성 검사로 확인하는 edu CLI, 한자와 분수를 다루는 예제 게임 2개가 들어 있습니다."
+	},
+	"repo": "HycJack/edu-game-harness",
+	"url": "https://github.com/HycJack/edu-game-harness",
+	"type": "skill",
+	"install": "npx skills add HycJack/edu-game-harness",
+	"tags": [
+		"skills",
+		"games",
+		"education",
+		"agents"
+	],
+	"screenshot": "edu-game-harness.webp",
+	"added": "2026-12-23T08:52:34Z"
+}
