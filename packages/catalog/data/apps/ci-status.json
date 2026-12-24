@@ -2,14 +2,14 @@
 	"$schema": "../schema/app.schema.json",
 	"slug": "ci-status",
 	"name": "ci-status",
-	"author": "yldm-tech",
+	"author": "yldm-ai",
 	"kind": "go",
 	"group": "dev",
 	"platforms": [
 		"web"
 	],
-	"url": "https://github.com/yldm-tech/ci-status",
-	"repo": "yldm-tech/ci-status",
+	"url": "https://github.com/yldm-ai/ci-status",
+	"repo": "yldm-ai/ci-status",
 	"summary": {
 		"en": "GitHub Actions dashboard drawn as a construction-site game",
 		"zh-CN": "GitHub Actions 实时工地游戏看板",
