@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "ecopaste-ayangweb",
+	"name": "EcoPaste",
+	"author": "ayangweb",
+	"kind": "go",
+	"platforms": [
+		"mac",
+		"win",
+		"linux"
+	],
+	"group": "system",
+	"url": "https://github.com/ayangweb/EcoPaste",
+	"repo": "ayangweb/EcoPaste",
+	"summary": {
+		"en": "Clipboard manager for macOS, Windows and Linux",
+		"zh-CN": "简洁高效的跨平台剪贴板管理工具",
+		"zh-TW": "簡潔高效的跨平台剪貼簿管理工具",
+		"ja": "macOS・Windows・Linux 対応のクリップボード管理",
+		"ko": "macOS·Windows·Linux용 클립보드 관리자"
+	},
+	"description": {
+		"en": "Lives in the menu bar or system tray and keeps a history of copied text, images, files and folders. Press Alt+C (⌥C on macOS) to search it, preview with Space and paste with Return. History stays on your device, with no account, cloud sync or telemetry. Written in Go with NSGo.",
+		"zh-CN": "常驻菜单栏或系统托盘，自动记录复制过的文本、图片、文件和文件夹。按 Alt+C（macOS 为 ⌥C）唤起面板，搜索历史，用空格键预览，按回车键粘贴。数据只存在本机，无需账号，没有云同步和遥测。用 NSGo 以 Go 编写。",
+		"zh-TW": "常駐選單列或系統匣，自動記錄複製過的文字、圖片、檔案和資料夾。按 Alt+C（macOS 為 ⌥C）叫出面板，搜尋歷史，以空白鍵預覽，按 Return 貼上。資料只存在本機，無需帳號，沒有雲端同步和遙測。以 NSGo 用 Go 撰寫。",
+		"ja": "メニューバーやシステムトレイに常駐し、コピーしたテキスト、画像、ファイル、フォルダーを記録します。Alt+C（macOS は ⌥C）で呼び出して検索し、スペースキーでプレビュー、Return で貼り付けます。履歴は端末内に保存され、アカウントもクラウド同期もテレメトリもありません。NSGo を使って Go で書かれています。",
+		"ko": "메뉴 막대나 시스템 트레이에 상주하며 복사한 텍스트, 이미지, 파일, 폴더를 기록합니다. Alt+C(macOS는 ⌥C)로 불러 검색하고, 스페이스 키로 미리 보고, Return 키로 붙여 넣습니다. 기록은 기기에만 저장되며 계정, 클라우드 동기화, 원격 측정이 없습니다. NSGo로 Go에서 작성했습니다."
+	},
+	"icon": {
+		"file": "ecopaste-ayangweb.webp"
+	},
+	"screenshot": "ecopaste-ayangweb.webp",
+	"added": "2026-12-24T06:33:00Z"
+}
