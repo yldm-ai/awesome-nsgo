@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "astrlink",
+	"name": "AstrLink",
+	"author": "Calcium-Ion",
+	"kind": "go",
+	"platforms": [
+		"mac",
+		"win",
+		"linux"
+	],
+	"group": "agents",
+	"url": "https://astrlink.com",
+	"repo": "Calcium-Ion/AstrLink",
+	"summary": {
+		"en": "Local gateway for AI agents with on-device redaction",
+		"zh-CN": "在本机为 AI 智能体脱敏敏感数据的本地网关",
+		"zh-TW": "在本機為 AI 代理遮蔽敏感資料的本地閘道",
+		"ja": "機密情報を端末内で秘匿化する AI エージェント向けゲートウェイ",
+		"ko": "민감 정보를 기기에서 가리는 AI 에이전트용 로컬 게이트웨이"
+	},
+	"description": {
+		"en": "Desktop app that runs a local gateway between your AI agents and model providers. Before a request goes upstream, it detects secrets, email addresses and phone numbers on your device, then warns, blocks or redacts them and can restore the values in responses. It connects Codex, Claude and Grok subscriptions and API providers, with model routing, failover and request records. Written in Go with NSGo.",
+		"zh-CN": "在本机运行 AI 智能体网关的桌面应用。请求发往模型服务商之前，先在本机检测密钥、邮箱地址、手机号等敏感内容，按策略提醒、拦截或脱敏，并可在响应中还原原值。可统一接入 Codex、Claude、Grok 订阅和各类 API 服务商，支持模型路由、故障转移和请求记录。用 NSGo 以 Go 编写。",
+		"zh-TW": "在本機執行 AI 代理閘道的桌面應用程式。請求送往模型供應商之前，先在本機偵測金鑰、電子郵件地址、電話號碼等敏感內容，依政策發出警告、阻擋或遮蔽，並可在回應中還原原值。可統一串接 Codex、Claude、Grok 訂閱與各家 API 供應商，支援模型路由、容錯移轉和請求紀錄。以 NSGo 用 Go 撰寫。",
+		"ja": "AI エージェントとモデルプロバイダーの間に立つローカルゲートウェイを動かすデスクトップアプリです。リクエストを送る前に、シークレットやメールアドレス、電話番号などを端末内で検出し、ポリシーに従って警告、ブロック、秘匿化を行い、応答では元の値に戻すこともできます。Codex、Claude、Grok のサブスクリプションや各種 API プロバイダーをまとめ、モデルルーティング、フェイルオーバー、リクエスト記録に対応します。NSGo を使って Go で書かれています。",
+		"ko": "AI 에이전트와 모델 제공업체 사이에서 로컬 게이트웨이를 실행하는 데스크톱 앱입니다. 요청을 보내기 전에 비밀 키, 이메일 주소, 전화번호 같은 민감 정보를 기기에서 감지해 정책에 따라 경고, 차단, 가림 처리하며, 응답에서는 원래 값으로 되돌릴 수 있습니다. Codex, Claude, Grok 구독과 여러 API 제공업체를 연결하고 모델 라우팅, 장애 조치, 요청 기록을 지원합니다. NSGo로 Go에서 작성했습니다."
+	},
+	"icon": {
+		"file": "astrlink.webp"
+	},
+	"screenshot": "astrlink.webp",
+	"added": "2026-12-24T08:57:14Z"
+}
