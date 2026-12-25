@@ -1,0 +1,37 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "nsgo-deployer",
+	"name": "NSGo Deployer",
+	"author": "nsgo-dev",
+	"kind": "go",
+	"group": "dev",
+	"platforms": [
+		"mac",
+		"win",
+		"linux"
+	],
+	"url": "https://github.com/nsgo-dev/nsgo-deployer",
+	"repo": "nsgo-dev/nsgo-deployer",
+	"summary": {
+		"en": "Deploys container images to Kubernetes, Fly.io and more",
+		"zh-CN": "部署容器镜像到 Kubernetes 等四个平台",
+		"zh-TW": "部署容器映像到 Kubernetes 等四個平台",
+		"ja": "コンテナイメージを Kubernetes や Fly.io へデプロイ",
+		"ko": "컨테이너 이미지를 Kubernetes, Fly.io 등에 배포"
+	},
+	"description": {
+		"en": "Deploys a container image to Kubernetes, Fly.io, Railway or a Docker server over SSH, and shows every change as a plan before it is applied. What was deployed is recorded on the platform itself, so no state file is needed. This desktop app is built with NSGo in Go for macOS, Windows and Linux; the same project also ships a command line tool and a Go library.",
+		"zh-CN": "把容器镜像部署到 Kubernetes、Fly.io、Railway 或通过 SSH 连接的 Docker 服务器，每次改动都先列成计划，确认后才执行。部署记录保存在平台本身，不需要状态文件。这款桌面应用用 NSGo 以 Go 编写，支持 macOS、Windows 和 Linux；同一项目还提供命令行工具和 Go 库。",
+		"zh-TW": "將容器映像部署到 Kubernetes、Fly.io、Railway 或透過 SSH 連線的 Docker 伺服器，每次變更都先列成計畫，確認後才執行。部署紀錄保存在平台本身，不需要狀態檔。這款桌面應用程式以 NSGo 用 Go 撰寫，支援 macOS、Windows 與 Linux；同一專案也提供命令列工具與 Go 函式庫。",
+		"ja": "コンテナイメージを Kubernetes、Fly.io、Railway、または SSH で接続した Docker サーバーへデプロイし、すべての変更を実行前にプランとして表示します。デプロイ内容はプラットフォーム側に記録されるため、状態ファイルは不要です。このデスクトップアプリは NSGo を使って Go で書かれた macOS・Windows・Linux 向けで、同じプロジェクトからコマンドラインツールと Go ライブラリも提供されています。",
+		"ko": "컨테이너 이미지를 Kubernetes, Fly.io, Railway 또는 SSH로 연결한 Docker 서버에 배포하며, 모든 변경 사항을 적용하기 전에 계획으로 먼저 보여 줍니다. 배포 내역은 플랫폼 자체에 기록되므로 상태 파일이 필요 없습니다. 이 데스크톱 앱은 NSGo로 Go에서 작성한 macOS·Windows·Linux용이며, 같은 프로젝트에서 명령줄 도구와 Go 라이브러리도 제공합니다."
+	},
+	"icon": {
+		"file": "nsgo-deployer.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "nsgo-deployer.webp",
+	"added": "2026-12-25T09:07:54Z"
+}
