@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "colorful-gpu-rgb",
+	"name": "Colorful GPU RGB",
+	"author": "DawnMagnet",
+	"kind": "go",
+	"group": "devices",
+	"platforms": [
+		"win"
+	],
+	"url": "https://github.com/DawnMagnet/colorful-gpu-rgb",
+	"repo": "DawnMagnet/colorful-gpu-rgb",
+	"summary": {
+		"en": "Controls the RGB LEDs of Colorful NVIDIA graphics cards",
+		"zh-CN": "控制七彩虹 NVIDIA 显卡的 RGB 灯光",
+		"zh-TW": "控制七彩虹 NVIDIA 顯示卡的 RGB 燈光",
+		"ja": "Colorful 製 NVIDIA GPU の RGB LED を制御",
+		"ko": "Colorful NVIDIA 그래픽카드의 RGB LED 제어"
+	},
+	"description": {
+		"en": "Controls the LEDs of Colorful NVIDIA graphics cards from a window or the gpurgb command line, without the vendor's software: static colors, or effects such as breath, wave and meteor. It talks to the card through the driver's nvapi64.dll and is tested only on an RTX 5060 Ti with Windows 11. Written in Go with NSGo, for Windows only.",
+		"zh-CN": "无需厂商软件，通过小窗口或 gpurgb 命令行控制七彩虹 NVIDIA 显卡的灯光，支持静态颜色以及呼吸、波浪、流星等灯效。程序借助显卡驱动自带的 nvapi64.dll 与显卡通信，目前只在 Windows 11 下的 RTX 5060 Ti 上测试过。用 NSGo 以 Go 编写，仅支持 Windows。",
+		"zh-TW": "不需原廠軟體，透過小視窗或 gpurgb 命令列控制七彩虹 NVIDIA 顯示卡的燈光，支援靜態顏色以及呼吸、波浪、流星等燈效。程式藉由顯示卡驅動程式內建的 nvapi64.dll 與顯示卡溝通，目前只在 Windows 11 的 RTX 5060 Ti 上測試過。以 NSGo 用 Go 撰寫，僅支援 Windows。",
+		"ja": "メーカー製ソフトを使わずに、小さなウィンドウか gpurgb コマンドから Colorful 製 NVIDIA グラフィックスカードの LED を制御します。単色のほか、ブレス、ウェーブ、流星などのエフェクトに対応します。ドライバー付属の nvapi64.dll を通じてカードと通信し、動作確認は Windows 11 上の RTX 5060 Ti のみです。NSGo を使って Go で書かれた Windows 専用アプリです。",
+		"ko": "제조사 소프트웨어 없이 작은 창이나 gpurgb 명령줄에서 Colorful NVIDIA 그래픽카드의 LED를 제어합니다. 단색 외에 브레스, 웨이브, 유성 같은 효과를 지원합니다. 드라이버에 포함된 nvapi64.dll로 카드와 통신하며, Windows 11의 RTX 5060 Ti에서만 테스트되었습니다. NSGo로 Go에서 작성한 Windows 전용 앱입니다."
+	},
+	"icon": {
+		"file": "colorful-gpu-rgb.webp"
+	},
+	"screenshot": "colorful-gpu-rgb.webp",
+	"added": "2026-12-25T09:07:54Z"
+}
