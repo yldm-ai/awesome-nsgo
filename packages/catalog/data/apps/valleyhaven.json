@@ -1,0 +1,38 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "valleyhaven",
+	"name": "Valleyhaven",
+	"author": "fuxiaohei",
+	"kind": "go",
+	"platforms": [
+		"mac",
+		"win",
+		"linux",
+		"web"
+	],
+	"group": "game",
+	"url": "https://github.com/fuxiaohei/valley-haven",
+	"repo": "fuxiaohei/valley-haven",
+	"summary": {
+		"en": "Low-poly valley generator and sandbox with seasons",
+		"zh-CN": "程序化低多边形山谷生成器与沙盒游戏",
+		"zh-TW": "程序化低多邊形山谷產生器與沙盒遊戲",
+		"ja": "四季と昼夜がある低ポリの谷を生成するサンドボックスゲーム",
+		"ko": "사계절과 낮밤이 있는 로우폴리 계곡 생성 샌드박스 게임"
+	},
+	"description": {
+		"en": "Generates a low-poly valley ringed by mountains from a seed, with a lake, a stream, forests and snowy peaks, rendered in 3D with six seasons and a day-night cycle. You paint thatched cottages, fenced wheat fields and dirt roads onto it; sandbox mode adds terrain sliders and season control. There are no residents or economy yet. Written in Go with NSGo, for desktop and the browser.",
+		"zh-CN": "按种子生成被高山环抱的低多边形山谷，有湖泊、溪流、森林与雪峰，实时 3D 渲染，带六个季节和昼夜循环。可以手绘茅草屋、围栏麦田和土路；沙盒模式还能调整地形、切换季节。目前还没有居民、经济等经营玩法。用 NSGo 以 Go 编写，可在桌面和浏览器中运行。",
+		"zh-TW": "依種子產生被高山環繞的低多邊形山谷，有湖泊、溪流、森林與雪峰，即時 3D 算繪，具備六個季節和晝夜循環。可以手繪茅草屋、圍籬麥田和土路；沙盒模式還能調整地形、切換季節。目前還沒有居民、經濟等經營玩法。以 NSGo 用 Go 撰寫，可在桌面和瀏覽器中執行。",
+		"ja": "シードから、山々に囲まれたローポリの谷を生成します。湖や小川、森、雪をかぶった峰があり、6 つの季節と昼夜の移り変わりをリアルタイム 3D で描きます。茅葺きの家、柵で囲んだ麦畑、土の道を手で描いて配置でき、サンドボックスモードでは地形の調整や季節の切り替えもできます。住民や経済といった経営要素はまだありません。NSGo を使って Go で書かれ、デスクトップとブラウザで動きます。",
+		"ko": "시드로 높은 산에 둘러싸인 로우폴리 계곡을 생성합니다. 호수와 개울, 숲, 눈 덮인 봉우리가 있고, 여섯 계절과 낮밤의 변화를 실시간 3D로 그립니다. 초가집, 울타리를 친 밀밭, 흙길을 직접 그려 놓을 수 있으며, 샌드박스 모드에서는 지형을 조정하고 계절을 바꿀 수도 있습니다. 주민이나 경제 같은 경영 요소는 아직 없습니다. NSGo로 Go에서 작성했으며 데스크톱과 브라우저에서 실행됩니다."
+	},
+	"icon": {
+		"file": "valleyhaven.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "valleyhaven.webp",
+	"added": "2026-12-26T08:45:12Z"
+}
