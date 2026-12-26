@@ -1,0 +1,37 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "myagents",
+	"name": "MyAgents",
+	"author": "wfu-work",
+	"kind": "go",
+	"platforms": [
+		"mac",
+		"ios",
+		"android"
+	],
+	"group": "agents",
+	"url": "https://github.com/wfu-work/myagents",
+	"repo": "wfu-work/myagents",
+	"summary": {
+		"en": "Background coding-agent host on a Mac with phone control",
+		"zh-CN": "在 Mac 后台托管编程智能体，手机远程操控",
+		"zh-TW": "在 Mac 背景託管程式設計代理，手機遠端操控",
+		"ja": "Mac でコーディングエージェントを常駐させ、スマホから操作",
+		"ko": "Mac에서 코딩 에이전트를 상주 실행하고 휴대폰으로 제어"
+	},
+	"description": {
+		"en": "Keeps Codex, Claude Code and Antigravity running in a background daemon on a Mac, across up to 12 Git repos or worktrees, so closing the window does not stop a task. A paired Android phone or iPhone follows live output, approves tool requests and reviews Git diffs line by line, with native notifications. Written in Go with NSGo.",
+		"zh-CN": "在 Mac 的后台守护进程中托管 Codex、Claude Code 与 Antigravity，最多同时挂载 12 个 Git 仓库或工作树，关闭窗口也不会中断任务。配对后的 Android 手机或 iPhone 可以查看实时输出、审批工具请求、逐行审查 Git 变更，并接收系统原生通知。用 NSGo 以 Go 编写。",
+		"zh-TW": "在 Mac 的背景常駐程式中託管 Codex、Claude Code 與 Antigravity，最多同時掛載 12 個 Git 儲存庫或工作樹，關閉視窗也不會中斷任務。配對後的 Android 手機或 iPhone 可以查看即時輸出、核准工具請求、逐行審查 Git 變更，並接收系統原生通知。以 NSGo 用 Go 撰寫。",
+		"ja": "Codex、Claude Code、Antigravity を Mac のバックグラウンドデーモンで動かし続け、最大 12 個の Git リポジトリやワークツリーを並行して扱います。ウィンドウを閉じてもタスクは止まりません。ペアリングした Android や iPhone から、リアルタイムの出力確認、ツール要求の承認、Git の差分の行単位レビューができ、ネイティブ通知も受け取れます。NSGo を使って Go で書かれています。",
+		"ko": "Codex, Claude Code, Antigravity를 Mac의 백그라운드 데몬에서 계속 실행하며, 최대 12개의 Git 저장소나 워크트리를 동시에 다룹니다. 창을 닫아도 작업은 멈추지 않습니다. 페어링한 Android 폰이나 iPhone에서 실시간 출력을 보고, 도구 요청을 승인하고, Git 변경 사항을 줄 단위로 리뷰할 수 있으며 네이티브 알림도 받습니다. NSGo로 Go에서 작성했습니다."
+	},
+	"icon": {
+		"file": "myagents.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "myagents.webp",
+	"added": "2026-12-26T08:45:12Z"
+}
