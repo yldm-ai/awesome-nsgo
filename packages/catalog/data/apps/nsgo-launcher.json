@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "nsgo-launcher",
+	"name": "NSGo Launcher",
+	"author": "nsgo-dev",
+	"kind": "go",
+	"group": "dev",
+	"platforms": [
+		"mac",
+		"win",
+		"linux"
+	],
+	"url": "https://nsgo.dev/launcher/",
+	"repo": "nsgo-dev/nsgo-launcher",
+	"summary": {
+		"en": "Set up Go, then create and manage NSGo apps and games",
+		"zh-CN": "配置 Go，创建并管理 NSGo 应用与游戏",
+		"zh-TW": "設定 Go，建立並管理 NSGo 應用與遊戲",
+		"ja": "Go を準備し、NSGo のアプリやゲームを作成・管理",
+		"ko": "Go를 준비하고 NSGo 앱과 게임을 만들고 관리"
+	},
+	"description": {
+		"en": "A desktop starting point for NSGo: it checks that Go is installed and recent enough, creates an app or NSGo Game project from a template, and runs, builds and publishes it. It also installs and switches NSGo and NSGo Game SDK versions, adds components to projects and can be extended with plugins. Written in Go with NSGo, for macOS, Windows and Linux.",
+		"zh-CN": "NSGo 的桌面入门工具：检查 Go 是否已安装且版本够新，用模板创建应用或 NSGo Game 项目，并完成运行、构建与发布。还能安装和切换 NSGo 与 NSGo Game 的 SDK 版本、为项目添加组件，并可通过插件扩展功能。用 NSGo 以 Go 编写，支持 macOS、Windows 和 Linux。",
+		"zh-TW": "NSGo 的桌面入門工具：檢查 Go 是否已安裝且版本夠新，以範本建立應用程式或 NSGo Game 專案，並完成執行、建置與發布。還能安裝和切換 NSGo 與 NSGo Game 的 SDK 版本、為專案加入元件，並可透過外掛擴充功能。以 NSGo 用 Go 撰寫，支援 macOS、Windows 和 Linux。",
+		"ja": "NSGo を始めるためのデスクトップアプリです。Go がインストール済みで十分新しいかを確認し、テンプレートからアプリや NSGo Game のプロジェクトを作成して、実行、ビルド、公開まで行えます。NSGo と NSGo Game の SDK バージョンのインストールや切り替え、プロジェクトへのコンポーネント追加もでき、プラグインで機能を拡張できます。NSGo を使って Go で書かれ、macOS、Windows、Linux で動きます。",
+		"ko": "NSGo를 시작하기 위한 데스크톱 앱입니다. Go가 설치되어 있고 버전이 충분히 최신인지 확인하고, 템플릿으로 앱이나 NSGo Game 프로젝트를 만든 뒤 실행, 빌드, 배포까지 할 수 있습니다. NSGo와 NSGo Game의 SDK 버전을 설치하고 전환하거나 프로젝트에 컴포넌트를 추가할 수 있으며, 플러그인으로 기능을 확장할 수 있습니다. NSGo로 Go에서 작성했으며 macOS, Windows, Linux에서 실행됩니다."
+	},
+	"icon": {
+		"file": "nsgo-launcher.webp"
+	},
+	"screenshot": "nsgo-launcher.webp",
+	"added": "2026-12-27T08:56:56Z"
+}
