@@ -29,9 +29,6 @@
 	"icon": {
 		"file": "myagents.webp"
 	},
-	"provisional": [
-		"icon"
-	],
 	"screenshot": "myagents.webp",
 	"added": "2026-12-26T08:45:12Z"
 }
