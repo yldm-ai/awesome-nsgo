@@ -2,7 +2,7 @@
 	"$schema": "../schema/app.schema.json",
 	"slug": "neohm",
 	"name": "NeoHM",
-	"author": "oneo-me",
+	"author": "oneo-dev",
 	"kind": "go",
 	"group": "devices",
 	"platforms": [
@@ -10,8 +10,8 @@
 		"win",
 		"linux"
 	],
-	"url": "https://oneo-me.github.io/neohm/",
-	"repo": "oneo-me/neohm",
+	"url": "https://oneo-dev.github.io/neohm/",
+	"repo": "oneo-dev/neohm",
 	"summary": {
 		"en": "Home Assistant control from the menu bar or tray",
 		"zh-CN": "菜单栏控制 Home Assistant 设备",
