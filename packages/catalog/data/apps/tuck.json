@@ -27,9 +27,6 @@
 	"icon": {
 		"file": "tuck.webp"
 	},
-	"provisional": [
-		"icon"
-	],
 	"screenshot": "tuck.webp",
 	"added": "2026-12-27T08:56:56Z"
 }
