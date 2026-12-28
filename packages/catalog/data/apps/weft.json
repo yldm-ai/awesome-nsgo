@@ -13,8 +13,8 @@
 		"android",
 		"web"
 	],
-	"url": "https://github.com/nsgo-dev/weft-app",
-	"repo": "nsgo-dev/weft-app",
+	"url": "https://github.com/nsgo-dev/nsgo-terminal",
+	"repo": "nsgo-dev/nsgo-terminal",
 	"summary": {
 		"en": "Persistent terminal multiplexer with AI agent status",
 		"zh-CN": "常驻终端复用器，显示 AI 编程代理状态",
