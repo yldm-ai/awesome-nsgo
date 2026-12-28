@@ -30,9 +30,6 @@
 	"icon": {
 		"file": "aether.webp"
 	},
-	"provisional": [
-		"screenshot"
-	],
 	"screenshot": "aether.webp",
 	"added": "2026-12-23T08:52:34Z"
 }
