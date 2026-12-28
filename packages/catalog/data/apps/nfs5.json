@@ -1,0 +1,37 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "nfs5",
+	"name": "NFS5",
+	"author": "abenoharukas",
+	"kind": "go",
+	"group": "game",
+	"platforms": [
+		"win",
+		"linux",
+		"web"
+	],
+	"url": "https://github.com/abenoharukas/NFS5",
+	"repo": "abenoharukas/NFS5",
+	"summary": {
+		"en": "Coastal time-trial driving game inspired by NFS5",
+		"zh-CN": "受 NFS5 启发的海岸计时赛驾驶游戏",
+		"zh-TW": "受 NFS5 啟發的海岸計時賽駕駛遊戲",
+		"ja": "NFS5 に着想を得た海岸タイムトライアルのドライブゲーム",
+		"ko": "NFS5에서 영감을 받은 해안 타임어택 게임"
+	},
+	"description": {
+		"en": "A procedural driving game inspired by Need for Speed: Porsche Unleashed. Its first scene, Côte d'Azur, is an 8.98 km coastal time trial in a Nissan Skyline R32, with an autopilot run, highlight replays from several cameras and a synthesized engine sound. This is the native version, written in Go with NSGo; the repo's browser version is made separately with Three.js and Vite.",
+		"zh-CN": "受《极品飞车：保时捷之旅》启发的程序化驾驶游戏。首个场景蔚蓝海岸（Côte d’Azur）是一段 8.98 公里的海岸计时赛，驾驶日产 Skyline R32，支持自动观赛、多机位精彩回放和实时合成的引擎声。这里收录的是用 NSGo 以 Go 编写的原生版，仓库中的浏览器版另用 Three.js 和 Vite 实现。",
+		"zh-TW": "受《極速快感：保時捷之旅》啟發的程序化駕駛遊戲。首個場景蔚藍海岸（Côte d’Azur）是一段 8.98 公里的海岸計時賽，駕駛日產 Skyline R32，支援自動觀賽、多機位精彩重播和即時合成的引擎聲。這裡收錄的是以 NSGo 用 Go 撰寫的原生版，儲存庫中的瀏覽器版另以 Three.js 和 Vite 實作。",
+		"ja": "Need for Speed: Porsche Unleashed に着想を得たプロシージャルなドライブゲームです。最初のシーン Côte d'Azur は日産 Skyline R32 で走る 8.98 km の海岸タイムトライアルで、自動観戦、複数カメラのリプレイ、合成エンジン音を備えます。NSGo を使って Go で書かれたネイティブ版で、ブラウザ版は Three.js と Vite で別に作られています。",
+		"ko": "Need for Speed: Porsche Unleashed에서 영감을 받은 절차적 드라이빙 게임입니다. 첫 장면 Côte d'Azur는 닛산 Skyline R32로 달리는 8.98km 해안 타임 트라이얼로, 자동 주행 관전, 여러 카메라 리플레이, 합성 엔진 소리를 갖췄습니다. NSGo로 Go에서 작성한 네이티브 버전이며, 브라우저 버전은 Three.js와 Vite로 따로 만들었습니다."
+	},
+	"icon": {
+		"file": "nfs5.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "nfs5.webp",
+	"added": "2026-12-28T09:54:26Z"
+}
