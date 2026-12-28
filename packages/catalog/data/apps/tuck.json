@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "tuck",
+	"name": "Tuck",
+	"author": "pocketlake",
+	"kind": "go",
+	"group": "system",
+	"platforms": [
+		"mac"
+	],
+	"url": "https://github.com/pocketlake/tuck",
+	"repo": "pocketlake/tuck",
+	"summary": {
+		"en": "Mac menu bar toolbox with screenshots and keep-awake",
+		"zh-CN": "Mac 菜单栏工具箱，集成截图贴图、防休眠等",
+		"zh-TW": "Mac 選單列工具箱，整合截圖釘圖、防睡眠等",
+		"ja": "スクショやスリープ防止をまとめた Mac メニューバーツール",
+		"ko": "스크린샷, 잠자기 방지를 모은 Mac 메뉴 막대 도구"
+	},
+	"description": {
+		"en": "Combines a menu bar organizer, region screenshots with annotation and floating desktop pins, a keep-awake timer, mouse side-button remapping, and hardware DPI control for Logitech HID++ 2.0 mice in one macOS menu bar app. Each tool can be switched on or off on its own. It supports Apple Silicon Macs only and is currently built from source. Written in Go with NSGo.",
+		"zh-CN": "把菜单栏图标整理、区域截图标注与桌面贴图、定时防休眠、鼠标侧键映射，以及罗技 HID++ 2.0 鼠标的硬件 DPI 调节集中到一个 macOS 菜单栏应用里，每个工具都可以单独开关。目前仅支持 Apple Silicon 的 Mac，需要从源码自行构建。用 NSGo 以 Go 编写。",
+		"zh-TW": "將選單列圖示整理、區域截圖標註與桌面釘圖、定時防睡眠、滑鼠側鍵對應，以及羅技 HID++ 2.0 滑鼠的硬體 DPI 調整集中在一個 macOS 選單列 App 裡，每個工具都能單獨開關。目前僅支援 Apple Silicon 的 Mac，需要從原始碼自行建置。以 NSGo 用 Go 撰寫。",
+		"ja": "メニューバーのアイコン整理、注釈付きの範囲スクリーンショットとデスクトップへのピン留め、タイマー付きのスリープ防止、マウスのサイドボタン割り当て、Logitech HID++ 2.0 マウスのハードウェア DPI 調整を、1 つの macOS メニューバーアプリにまとめています。各ツールは個別にオン・オフできます。対応は Apple Silicon の Mac のみで、現在はソースからビルドして使います。NSGo を使って Go で書かれています。",
+		"ko": "메뉴 막대 아이콘 정리, 주석을 달 수 있는 영역 스크린샷과 데스크톱 고정, 타이머가 있는 잠자기 방지, 마우스 측면 버튼 매핑, Logitech HID++ 2.0 마우스의 하드웨어 DPI 조정을 하나의 macOS 메뉴 막대 앱에 모았습니다. 각 도구는 따로 켜고 끌 수 있습니다. Apple Silicon Mac만 지원하며 현재는 소스에서 직접 빌드해 사용합니다. NSGo로 Go에서 작성했습니다."
+	},
+	"icon": {
+		"file": "tuck.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "tuck.webp",
+	"added": "2026-12-27T08:56:56Z"
+}
