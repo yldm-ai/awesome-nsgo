@@ -29,9 +29,6 @@
 	"icon": {
 		"file": "nsgo-deployer.webp"
 	},
-	"provisional": [
-		"icon"
-	],
 	"screenshot": "nsgo-deployer.webp",
 	"added": "2026-12-25T09:07:54Z"
 }
