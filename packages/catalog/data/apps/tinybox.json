@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "tinybox",
+	"name": "TinyBox",
+	"author": "ca-x",
+	"kind": "go",
+	"platforms": [
+		"linux"
+	],
+	"group": "dev",
+	"url": "https://github.com/ca-x/tinybox",
+	"repo": "ca-x/tinybox",
+	"summary": {
+		"en": "Desktop client for self-hosted TinyBox Linux dev boxes",
+		"zh-CN": "连接 TinyBox 开发实例的桌面客户端",
+		"zh-TW": "連線 TinyBox 開發實例的桌面用戶端",
+		"ja": "TinyBox の開発インスタンスに接続するクライアント",
+		"ko": "TinyBox 개발 인스턴스 접속용 데스크톱 클라이언트"
+	},
+	"description": {
+		"en": "Desktop client for TinyBox, a self-hosted service that runs emulated Linux instances with their own terminals and persistent workspaces. Enter the server address and key to list instances, then connect to a running one or start it and connect. Only this Linux x86-64 client is written in Go with NSGo; the Docker server, web console and CLI are made separately.",
+		"zh-CN": "TinyBox 的桌面客户端。TinyBox 是一个自托管服务，以模拟方式运行多个 Linux 实例，每个实例都有自己的终端和持久工作区。输入服务地址和密钥即可加载实例列表，连接运行中的实例，或直接启动并连接。只有这个 Linux x86-64 客户端用 NSGo 以 Go 编写，Docker 服务端、Web 控制台和 CLI 另行构建。",
+		"zh-TW": "TinyBox 的桌面用戶端。TinyBox 是一個自架服務，以模擬方式執行多個 Linux 實例，每個實例都有自己的終端機和持久工作區。輸入服務位址和金鑰即可載入實例清單，連線到執行中的實例，或直接啟動並連線。只有這個 Linux x86-64 用戶端以 NSGo 用 Go 撰寫，Docker 伺服器、Web 主控台和 CLI 另行建置。",
+		"ja": "TinyBox のデスクトップクライアントです。TinyBox は、ターミナルと永続ワークスペースを備えた Linux インスタンスをエミュレーションで動かすセルフホスト型サービスです。サーバーのアドレスとキーを入れると一覧を読み込み、実行中のものに接続するか、起動して接続できます。NSGo を使い Go で書かれたのはこの Linux x86-64 クライアントのみで、サーバー、Web コンソール、CLI は別に作られています。",
+		"ko": "TinyBox의 데스크톱 클라이언트입니다. TinyBox는 각자 터미널과 영구 작업 공간을 가진 Linux 인스턴스를 에뮬레이션으로 실행하는 셀프 호스팅 서비스입니다. 서버 주소와 키를 입력하면 인스턴스 목록을 불러오고, 실행 중인 인스턴스에 접속하거나 바로 시작해 접속할 수 있습니다. NSGo로 Go에서 작성한 것은 이 Linux x86-64 클라이언트뿐이며, Docker 서버와 웹 콘솔, CLI는 따로 만들어졌습니다."
+	},
+	"icon": {
+		"file": "tinybox.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "tinybox.webp",
+	"added": "2026-12-27T08:56:56Z"
+}
