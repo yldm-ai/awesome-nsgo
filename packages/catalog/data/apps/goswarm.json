@@ -1,0 +1,37 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "goswarm",
+	"name": "Goswarm",
+	"author": "monkeyWie",
+	"kind": "go",
+	"group": "agents",
+	"platforms": [
+		"mac",
+		"win",
+		"linux",
+		"ios",
+		"android",
+		"web"
+	],
+	"url": "https://goswarm.ai",
+	"repo": "monkeyWie/goswarm",
+	"summary": {
+		"en": "Run coding agents on your computers and follow remotely",
+		"zh-CN": "在自己的电脑上运行编程智能体，随处远程跟进",
+		"zh-TW": "在自己的電腦上執行程式設計代理，隨處遠端跟進",
+		"ja": "手元の PC でコーディングエージェントを動かし、離れて確認",
+		"ko": "내 컴퓨터에서 코딩 에이전트를 실행하고 어디서나 확인"
+	},
+	"description": {
+		"en": "Runs Codex, Claude Code and other coding agents on your own computers. A paired phone or browser follows terminal output, reviews diffs and answers approvals, and session traffic is encrypted end to end. The desktop, mobile and web clients are written in Go with NSGo. The pairing service is a separate Go server or Cloudflare Worker that you can also host yourself.",
+		"zh-CN": "在自己的电脑上运行 Codex、Claude Code 等编程智能体，配对的手机或浏览器可以查看终端输出、审查代码差异、处理审批请求，会话流量端到端加密。桌面、移动和 Web 客户端用 NSGo 以 Go 编写；配对服务则是单独的 Go 服务或 Cloudflare Worker，也可以自行部署。",
+		"zh-TW": "在自己的電腦上執行 Codex、Claude Code 等程式設計代理，配對的手機或瀏覽器可以查看終端機輸出、審查程式碼差異、處理核准請求，工作階段流量端對端加密。桌面、行動和 Web 用戶端以 NSGo 用 Go 撰寫；配對服務則是另外的 Go 服務或 Cloudflare Worker，也可以自行架設。",
+		"ja": "Codex、Claude Code などのコーディングエージェントを自分の PC で動かし、ペアリングしたスマホやブラウザから、ターミナル出力の確認、差分のレビュー、承認への応答ができます。通信はエンドツーエンドで暗号化されます。デスクトップ、モバイル、Web のクライアントは NSGo を使って Go で書かれています。ペアリング用サーバーは別の Go サービスか Cloudflare Worker で、自前でも運用できます。",
+		"ko": "Codex, Claude Code 같은 코딩 에이전트를 내 컴퓨터에서 실행하고, 페어링한 휴대폰이나 브라우저에서 터미널 출력을 보고 변경 사항을 리뷰하며 승인 요청에 응답할 수 있습니다. 세션 통신은 종단 간 암호화됩니다. 데스크톱, 모바일, 웹 클라이언트는 NSGo로 Go에서 작성했습니다. 페어링 서버는 별도의 Go 서비스나 Cloudflare Worker이며 직접 운영할 수도 있습니다."
+	},
+	"icon": {
+		"file": "goswarm.webp"
+	},
+	"screenshot": "goswarm.webp",
+	"added": "2026-12-28T09:54:26Z"
+}
