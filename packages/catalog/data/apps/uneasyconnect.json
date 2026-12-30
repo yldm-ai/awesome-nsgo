@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "uneasyconnect",
+	"name": "UnEasyConnect",
+	"author": "NemoAlex",
+	"kind": "go",
+	"platforms": [
+		"mac",
+		"win",
+		"linux"
+	],
+	"group": "network",
+	"url": "https://nemoalex.github.io/UnEasyConnect/",
+	"repo": "NemoAlex/UnEasyConnect",
+	"summary": {
+		"en": "VPN client for EasyConnect, aTrust, TopSAP and SSH",
+		"zh-CN": "EasyConnect 等 VPN 客户端",
+		"zh-TW": "EasyConnect 等 VPN 用戶端",
+		"ja": "EasyConnect などに対応する VPN クライアント",
+		"ko": "EasyConnect 등을 지원하는 VPN 클라이언트"
+	},
+	"description": {
+		"en": "A third-party client for EasyConnect, aTrust, TopSAP and SSH tunnels that needs no official client and can keep several VPN connections at once, over a system TUN device (admin rights needed) or local SOCKS5 ports. This is the desktop version, written in Go with NSGo; the command-line version is built separately.",
+		"zh-CN": "EasyConnect、aTrust、天融信 TopSAP 和 SSH 隧道的第三方客户端，无需安装官方客户端，可同时连接多个 VPN，通过系统 TUN（需管理员权限）或本地 SOCKS5 端口接入。这里收录的桌面版用 NSGo 以 Go 编写，命令行版另行构建。",
+		"zh-TW": "EasyConnect、aTrust、天融信 TopSAP 和 SSH 通道的第三方用戶端，不必安裝官方用戶端，可同時連線多個 VPN，透過系統 TUN（需系統管理員權限）或本機 SOCKS5 連接埠接入。這裡收錄的桌面版以 NSGo 用 Go 撰寫，命令列版另外建置。",
+		"ja": "EasyConnect、aTrust、天融信 TopSAP、SSH トンネルに対応するサードパーティ製クライアントで、公式クライアントなしで複数の VPN に同時接続できます。接続はシステム TUN（管理者権限が必要）かローカルの SOCKS5 ポートを経由します。NSGo を使って Go で書かれたデスクトップ版で、コマンドライン版は別にビルドされています。",
+		"ko": "EasyConnect, aTrust, TopSAP, SSH 터널을 지원하는 서드파티 클라이언트로, 공식 클라이언트 없이 여러 VPN에 동시에 연결할 수 있습니다. 시스템 TUN(관리자 권한 필요)이나 로컬 SOCKS5 포트로 접속합니다. NSGo로 Go에서 작성한 데스크톱 버전이며, 명령줄 버전은 따로 빌드됩니다."
+	},
+	"icon": {
+		"file": "uneasyconnect.webp"
+	},
+	"screenshot": "uneasyconnect.webp",
+	"added": "2026-12-30T09:27:05Z"
+}
