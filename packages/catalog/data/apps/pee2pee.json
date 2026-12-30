@@ -1,0 +1,36 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "pee2pee",
+	"name": "pee2pee",
+	"author": "envermeister",
+	"kind": "go",
+	"group": "system",
+	"platforms": [
+		"mac",
+		"win",
+		"linux",
+		"ios",
+		"android"
+	],
+	"url": "https://github.com/envermeister/pee2pee",
+	"repo": "envermeister/pee2pee",
+	"summary": {
+		"en": "Send files and text to another device, encrypted",
+		"zh-CN": "把文件和文字端到端加密发送到另一台设备",
+		"zh-TW": "將檔案和文字以端對端加密傳到另一台裝置",
+		"ja": "ファイルやテキストを暗号化して別の端末へ直接送信",
+		"ko": "파일과 텍스트를 암호화해 다른 기기로 전송"
+	},
+	"description": {
+		"en": "A native app around croc that sends files, folders and text to another device with a three-word code, QR code or link, end-to-end encrypted. On the same Wi-Fi it can also find nearby devices through LocalSend, including the official LocalSend apps. Written in Go with NSGo; the phone versions are so far tested only in a simulator and emulator.",
+		"zh-CN": "基于 croc 的原生应用，用三个单词组成的口令、二维码或链接，把文件、文件夹和文字发送到另一台设备，全程端到端加密。在同一 Wi-Fi 下还能通过 LocalSend 发现附近设备，包括官方 LocalSend 应用。用 NSGo 以 Go 编写；手机版目前只在模拟器中测试过。",
+		"zh-TW": "以 croc 為基礎的原生 App，用三個單字組成的代碼、QR 碼或連結，把檔案、資料夾和文字傳到另一台裝置，全程端對端加密。在同一個 Wi-Fi 下也能透過 LocalSend 找到附近裝置，包括官方的 LocalSend App。以 NSGo 用 Go 撰寫；手機版目前只在模擬器中測試過。",
+		"ja": "croc をベースにしたネイティブアプリで、3 つの単語のコード、QR コード、リンクを使って、ファイル、フォルダ、テキストを別の端末へエンドツーエンド暗号化で送れます。同じ Wi-Fi 内では LocalSend で近くの端末を見つけることもでき、公式の LocalSend アプリにも送れます。NSGo を使って Go で書かれています。スマホ版はまだシミュレーターとエミュレーターでのみ検証されています。",
+		"ko": "croc 기반의 네이티브 앱으로, 세 단어 코드나 QR 코드, 링크로 파일, 폴더, 텍스트를 다른 기기에 종단 간 암호화해 보냅니다. 같은 Wi-Fi에서는 LocalSend로 주변 기기를 찾아 공식 LocalSend 앱과도 주고받을 수 있습니다. NSGo로 Go에서 작성했으며, 휴대폰 버전은 아직 시뮬레이터와 에뮬레이터에서만 테스트했습니다."
+	},
+	"icon": {
+		"file": "pee2pee.webp"
+	},
+	"screenshot": "pee2pee.webp",
+	"added": "2026-12-30T09:27:05Z"
+}
