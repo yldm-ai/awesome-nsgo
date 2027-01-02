@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "pdf-previewer",
+	"name": "PDF Previewer",
+	"author": "EvilIrving",
+	"kind": "go",
+	"group": "notes",
+	"platforms": [
+		"mac",
+		"win",
+		"linux"
+	],
+	"url": "https://pdf-previewer-liart.vercel.app",
+	"repo": "EvilIrving/pdf-previewer",
+	"summary": {
+		"en": "Offline PDF reader that opens folders as a file tree",
+		"zh-CN": "离线 PDF 阅读器，按文件树浏览文件夹",
+		"zh-TW": "離線 PDF 閱讀器，以檔案樹瀏覽資料夾",
+		"ja": "フォルダをファイルツリーで開くオフライン PDF リーダー",
+		"ko": "폴더를 파일 트리로 여는 오프라인 PDF 리더"
+	},
+	"description": {
+		"en": "An offline PDF reader for macOS, Windows and Linux. It opens a folder of PDFs as a file tree you can filter by name, shows chapter outlines and remembers your last document, page and zoom. Nothing leaves your computer: no server, account or uploads. Written in Go with NSGo, it also has command-line options to print outlines or export a page as PNG.",
+		"zh-CN": "适用于 macOS、Windows 和 Linux 的离线 PDF 阅读器。可将整个文件夹以文件树打开并按文件名筛选，显示章节目录，并记住上次阅读的文档、页码和缩放比例。文件始终留在本机，无需服务器、账号或上传。用 NSGo 以 Go 编写，也可在命令行查看目录或将某页导出为 PNG。",
+		"zh-TW": "適用於 macOS、Windows 和 Linux 的離線 PDF 閱讀器。可將整個資料夾以檔案樹開啟並依檔名篩選，顯示章節目錄，並記住上次閱讀的文件、頁碼和縮放比例。檔案始終留在本機，不需伺服器、帳號或上傳。以 NSGo 用 Go 撰寫，也能在命令列查看目錄或將某頁匯出為 PNG。",
+		"ja": "macOS、Windows、Linux 向けのオフライン PDF リーダーです。フォルダ内の PDF をファイルツリーで開いてファイル名で絞り込め、章の目次を表示し、最後に読んだ文書、ページ、ズームを記憶します。サーバーもアカウントも不要で、ファイルは手元から出ません。NSGo を使って Go で書かれ、コマンドラインから目次の表示やページの PNG 書き出しもできます。",
+		"ko": "macOS, Windows, Linux용 오프라인 PDF 리더입니다. 폴더의 PDF를 파일 트리로 열어 파일 이름으로 걸러 보고, 장 목차를 표시하며, 마지막으로 읽던 문서와 페이지, 확대 비율을 기억합니다. 서버나 계정, 업로드 없이 파일은 내 컴퓨터에만 남습니다. NSGo로 Go에서 작성했으며, 명령줄에서 목차를 출력하거나 페이지를 PNG로 내보낼 수도 있습니다."
+	},
+	"icon": {
+		"file": "pdf-previewer.webp"
+	},
+	"screenshot": "pdf-previewer.webp",
+	"added": "2027-01-01T09:53:20Z"
+}
