@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "xtty",
+	"name": "xTTY",
+	"author": "everyx",
+	"kind": "go",
+	"group": "dev",
+	"platforms": [
+		"linux"
+	],
+	"url": "https://github.com/everyx/xtty",
+	"repo": "everyx/xtty",
+	"summary": {
+		"en": "Linux terminal with tabs and splits on Ghostty's core",
+		"zh-CN": "基于 Ghostty 的 Linux 终端",
+		"zh-TW": "基於 Ghostty 的 Linux 終端機",
+		"ja": "Ghostty のコアを使った Linux 用ターミナル",
+		"ko": "Ghostty 코어 기반의 Linux 터미널"
+	},
+	"description": {
+		"en": "A Linux terminal emulator built in Go with NSGo for its UI, over Ghostty's terminal core libghostty-vt. It has tabs, splits, multiple windows, scrollback search, modern protocols such as the Kitty keyboard protocol, and a commented TOML config that reloads as you edit it. Linux is the only supported platform, and the project is an early work in progress.",
+		"zh-CN": "Linux 终端模拟器，界面用 NSGo 以 Go 编写，终端内核采用 Ghostty 的 libghostty-vt。支持标签页、分屏、多窗口、回滚搜索，以及 Kitty 键盘协议等现代终端协议；首次运行会生成带注释的 TOML 配置文件，编辑后即时生效。目前仅支持 Linux，项目仍处于早期开发阶段。",
+		"zh-TW": "Linux 終端機模擬器，介面以 NSGo 用 Go 撰寫，終端核心採用 Ghostty 的 libghostty-vt。支援分頁、分割窗格、多視窗、回捲搜尋，以及 Kitty 鍵盤協定等現代終端協定；首次執行會產生附註解的 TOML 設定檔，編輯後即時生效。目前僅支援 Linux，專案仍在早期開發階段。",
+		"ja": "Linux 向けのターミナルエミュレーターで、UI は NSGo を使って Go で書かれ、端末のコアには Ghostty の libghostty-vt を使っています。タブ、分割、複数ウィンドウ、スクロールバック検索、Kitty キーボードプロトコルなどの最新プロトコルに対応し、コメント付きの TOML 設定ファイルは編集するとすぐに反映されます。対応は Linux のみで、まだ開発初期の段階です。",
+		"ko": "Linux용 터미널 에뮬레이터로, UI는 NSGo로 Go에서 작성했고 터미널 코어는 Ghostty의 libghostty-vt를 사용합니다. 탭, 분할, 여러 창, 스크롤백 검색, Kitty 키보드 프로토콜 같은 최신 프로토콜을 지원하며, 주석이 달린 TOML 설정 파일은 편집하면 바로 반영됩니다. Linux만 지원하며 아직 초기 개발 단계입니다."
+	},
+	"icon": {
+		"file": "xtty.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "xtty.webp",
+	"added": "2026-12-30T09:27:05Z"
+}
