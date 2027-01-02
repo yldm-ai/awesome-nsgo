@@ -1,0 +1,37 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "hopper",
+	"name": "Hopper",
+	"author": "HKMV",
+	"kind": "go",
+	"group": "notes",
+	"platforms": [
+		"mac",
+		"win",
+		"linux",
+		"ios",
+		"android",
+		"web"
+	],
+	"url": "https://github.com/HKMV/hopper",
+	"repo": "HKMV/hopper",
+	"summary": {
+		"en": "Collect and assign requirements, then generate reports",
+		"zh-CN": "本地优先的需求管理，分派排期并生成报告",
+		"zh-TW": "本機優先的需求管理，指派排程並產生報告",
+		"ja": "要件を集めて割り振り、週報や月報を作るローカル管理ツール",
+		"ko": "요구사항을 모아 배정하고 보고서를 만드는 로컬 도구"
+	},
+	"description": {
+		"en": "A local-first requirements manager that collects requests from orders, chats and documents into a pool, assigns and schedules them, shows each person's workload and generates weekly, monthly and yearly reports. Everyday work runs offline; AI is optional, and data moves by local or WebDAV backup, not sync. Built with NSGo, with the UI in TSX and the logic in Go.",
+		"zh-CN": "本地优先的需求管理工具：把订单、聊天或文档里的零散需求收进需求池，分派给负责人并排期，查看人员负荷，再生成周报、月报和年报。日常操作可离线完成，AI 默认关闭，数据通过本机或 WebDAV 备份迁移，设备之间不会自动同步。用 NSGo 构建，界面用 TSX 编写，逻辑用 Go。",
+		"zh-TW": "本機優先的需求管理工具：把訂單、聊天或文件裡的零散需求收進需求池，指派給負責人並排程，查看人員負荷，再產生週報、月報和年報。日常操作可離線完成，AI 預設關閉，資料透過本機或 WebDAV 備份轉移，裝置之間不會自動同步。以 NSGo 建置，介面用 TSX 撰寫，邏輯用 Go。",
+		"ja": "ローカルファーストの要件管理ツールです。注文やチャット、文書に散らばった要望を要件プールに集め、担当者への割り当てと日程調整、負荷の確認を行い、週報・月報・年報を作れます。作業はオフラインで完結し、AI は既定でオフ、データはローカルか WebDAV のバックアップで移し、自動同期はありません。NSGo で作られ、UI は TSX、ロジックは Go で書かれています。",
+		"ko": "로컬 우선 요구사항 관리 도구입니다. 주문, 채팅, 문서에 흩어진 요청을 요구사항 풀에 모아 담당자에게 배정하고 일정을 잡으며, 인원별 업무량을 확인하고 주간·월간·연간 보고서를 만듭니다. 오프라인으로 작업할 수 있고 AI는 기본적으로 꺼져 있으며, 데이터는 로컬이나 WebDAV 백업으로 옮기고 자동 동기화는 없습니다. NSGo로 만들었으며 UI는 TSX, 로직은 Go로 작성했습니다."
+	},
+	"icon": {
+		"file": "hopper.webp"
+	},
+	"screenshot": "hopper.webp",
+	"added": "2026-12-31T09:32:43Z"
+}
