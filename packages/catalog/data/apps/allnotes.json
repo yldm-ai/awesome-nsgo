@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "allnotes",
+	"name": "AllNotes",
+	"author": "logdns",
+	"kind": "go",
+	"group": "notes",
+	"platforms": [
+		"ios"
+	],
+	"url": "https://2sb.org/allnotes/",
+	"repo": "logdns/AllNotes",
+	"summary": {
+		"en": "Local-first notes with checklists, reminders and sync",
+		"zh-CN": "本地优先的备忘录，支持清单、提醒和可选同步",
+		"zh-TW": "本機優先的備忘錄，支援清單、提醒與選用同步",
+		"ja": "ローカル優先のメモ。チェックリスト、リマインダー、同期対応",
+		"ko": "로컬 우선 메모 앱, 체크리스트·알림·선택적 동기화"
+	},
+	"description": {
+		"en": "A local-first notes app that works offline with no account and keeps notes on the device by default. It has rich text with photos, checklists, one-time reminders, search across titles, text and folders, and Markdown export, plus optional sync through WebDAV, S3 or a folder, without end-to-end encryption. It is written in Go with NSGo.",
+		"zh-CN": "本地优先的备忘录，无需注册，断网也能写，笔记默认保存在本机。支持图文编辑、清单、本机一次性提醒、按标题、正文和文件夹搜索，以及 Markdown 导出；可选通过 WebDAV、S3 或同步目录同步，但没有端到端加密。用 NSGo 以 Go 编写。",
+		"zh-TW": "本機優先的備忘錄，不需註冊，離線也能寫，筆記預設儲存在本機。支援圖文編輯、清單、本機一次性提醒、依標題、內文和資料夾搜尋，以及 Markdown 匯出；可選擇透過 WebDAV、S3 或同步資料夾同步，但沒有端對端加密。以 NSGo 用 Go 撰寫。",
+		"ja": "ローカル優先のメモアプリで、登録不要、オフラインでも書け、ノートは標準で端末内に保存されます。写真入りのリッチテキスト、チェックリスト、一回限りのリマインダー、タイトル・本文・フォルダの検索、Markdown 書き出しに対応します。WebDAV、S3、同期フォルダによる同期も選べますが、エンドツーエンド暗号化はありません。NSGo を使って Go で書かれています。",
+		"ko": "가입 없이 오프라인에서도 쓸 수 있는 로컬 우선 메모 앱으로, 메모는 기본적으로 기기에 저장됩니다. 사진을 넣는 서식 있는 편집, 체크리스트, 일회성 알림, 제목·본문·폴더 검색, Markdown 내보내기를 지원합니다. WebDAV, S3, 동기화 폴더를 통한 동기화를 선택할 수 있지만 종단 간 암호화는 없습니다. NSGo로 Go에서 작성했습니다."
+	},
+	"icon": {
+		"file": "allnotes.webp"
+	},
+	"screenshot": "allnotes.webp",
+	"added": "2026-12-29T09:42:59Z"
+}
