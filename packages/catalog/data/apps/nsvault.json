@@ -1,0 +1,37 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "nsvault",
+	"name": "NSVault",
+	"author": "steamplus-kit",
+	"kind": "go",
+	"group": "game",
+	"platforms": [
+		"mac",
+		"win",
+		"android"
+	],
+	"url": "https://github.com/steamplus-kit/nsvault",
+	"repo": "steamplus-kit/nsvault",
+	"summary": {
+		"en": "Offline tracker for Nintendo Switch game cartridges",
+		"zh-CN": "离线管理 Switch 实体卡带收藏",
+		"zh-TW": "離線管理 Switch 實體卡匣收藏",
+		"ja": "Switch のゲームカードをオフラインで収集管理",
+		"ko": "Switch 게임 카드 수집을 오프라인으로 관리"
+	},
+	"description": {
+		"en": "Tracks Nintendo Switch and Switch 2 cartridges offline, with a built-in catalog of 4,482 games and 11,326 release records. Each cartridge records its region, card number, price, purchase date and wear, and sits on a display shelf or bookshelf wall beside a release timeline and a wishlist. Data stays on the device and exports to JSON. Written in Go with NSGo.",
+		"zh-CN": "离线管理 Nintendo Switch 与 Switch 2 实体卡带收藏，内嵌 4,482 款游戏目录和 11,326 条发售记录。每张卡带可记录地区、卡号、入手价、购买日期和磨损度，以展柜或书架墙陈列，另有发售时间线和心愿单。数据只存本机，可导出为 JSON。用 NSGo 以 Go 编写。",
+		"zh-TW": "離線管理 Nintendo Switch 與 Switch 2 實體卡匣收藏，內建 4,482 款遊戲目錄和 11,326 筆發售紀錄。每片卡匣可記錄地區、卡號、購入價、購買日期和磨損程度，以展示櫃或書架牆陳列，另有發售時間軸和願望清單。資料只存在本機，可匯出為 JSON。以 NSGo 用 Go 撰寫。",
+		"ja": "Nintendo Switch と Switch 2 のゲームカードをオフラインで管理するアプリで、4,482 本のゲーム目録と 11,326 件の発売記録を内蔵しています。カードごとに地域、カード番号、購入価格、購入日、傷み具合を記録し、展示棚や本棚風の画面に並べられ、発売タイムラインとウィッシュリストも備えます。データは端末内だけに保存され、JSON で書き出せます。NSGo を使って Go で書かれています。",
+		"ko": "Nintendo Switch와 Switch 2 게임 카드 수집을 오프라인으로 관리하는 앱으로, 4,482개 게임 목록과 11,326건의 발매 기록이 내장되어 있습니다. 카드마다 지역, 카드 번호, 구입가, 구입 날짜, 마모도를 기록하고 진열장이나 책장 화면에 전시하며, 발매 타임라인과 위시리스트도 있습니다. 데이터는 기기에만 저장되고 JSON으로 내보낼 수 있습니다. NSGo로 Go에서 작성했습니다."
+	},
+	"icon": {
+		"file": "nsvault.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "nsvault.webp",
+	"added": "2027-01-02T09:16:20Z"
+}
