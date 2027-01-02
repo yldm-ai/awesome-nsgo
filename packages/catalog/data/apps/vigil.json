@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "vigil",
+	"name": "Vigil",
+	"author": "SmallRob",
+	"kind": "go",
+	"group": "system",
+	"platforms": [
+		"mac",
+		"win",
+		"linux"
+	],
+	"url": "https://github.com/SmallRob/nsgo-vigil",
+	"repo": "SmallRob/nsgo-vigil",
+	"summary": {
+		"en": "Clean up and tune your PC and monitor servers over SSH",
+		"zh-CN": "清理优化电脑，监控服务器与 SSH 主机",
+		"zh-TW": "清理最佳化電腦，監控伺服器與 SSH 主機",
+		"ja": "PC の掃除と調整、サーバーと SSH ホストの監視",
+		"ko": "PC 정리와 최적화, 서버와 SSH 호스트 모니터링"
+	},
+	"description": {
+		"en": "Cleans up disks and memory, applies reversible system tweaks and manages processes and startup items on Windows, macOS and Linux. Its fleet pages monitor the local server with live charts and replay, and remote Linux hosts over read-only SSH. The desktop app is written in Go with NSGo; the server and web dashboard it connects to are a separate Python FastAPI service.",
+		"zh-CN": "在 Windows、macOS 和 Linux 上清理磁盘和内存，应用可还原的系统优化，并管理进程和开机启动项。服务器页面用实时图表和回放监控本地服务器，并通过只读 SSH 监控远程 Linux 主机。桌面应用用 NSGo 以 Go 编写；它连接的服务器和 Web 仪表盘是单独的 Python FastAPI 服务。",
+		"zh-TW": "在 Windows、macOS 和 Linux 上清理磁碟和記憶體，套用可還原的系統最佳化，並管理處理程序和開機啟動項目。伺服器頁面以即時圖表和重播監控本機伺服器，並透過唯讀 SSH 監控遠端 Linux 主機。桌面應用程式以 NSGo 用 Go 撰寫；它連線的伺服器和 Web 儀表板是另外的 Python FastAPI 服務。",
+		"ja": "Windows、macOS、Linux でディスクとメモリを掃除し、元に戻せるシステム調整を適用し、プロセスやスタートアップ項目を管理できます。サーバー用のページではローカルサーバーをリアルタイムのグラフやリプレイで監視し、リモートの Linux ホストも読み取り専用の SSH で監視します。デスクトップアプリは NSGo を使って Go で書かれており、接続先のサーバーと Web ダッシュボードは別の Python FastAPI サービスです。",
+		"ko": "Windows, macOS, Linux에서 디스크와 메모리를 정리하고, 되돌릴 수 있는 시스템 최적화를 적용하며, 프로세스와 시작 프로그램을 관리합니다. 서버 페이지에서는 로컬 서버를 실시간 차트와 리플레이로 모니터링하고, 원격 Linux 호스트도 읽기 전용 SSH로 살펴봅니다. 데스크톱 앱은 NSGo로 Go에서 작성했으며, 연결하는 서버와 웹 대시보드는 별도의 Python FastAPI 서비스입니다."
+	},
+	"icon": {
+		"file": "vigil.webp"
+	},
+	"screenshot": "vigil.webp",
+	"added": "2027-01-02T09:16:20Z"
+}
