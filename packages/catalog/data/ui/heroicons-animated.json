@@ -1,0 +1,20 @@
+{
+	"$schema": "../schema/ui.schema.json",
+	"slug": "heroicons-animated",
+	"name": "heroicons-animated",
+	"author": "Aniket-508",
+	"tag": "icons",
+	"surface": "go",
+	"summary": {
+		"en": "Animated Heroicons for Go apps on NSGo, drawn frame by frame: the NSGo package of a Heroicons library that also ships for React, Vue, SwiftUI, Flutter and other frameworks.",
+		"zh-CN": "面向 NSGo Go 应用的动画 Heroicons 图标，逐帧绘制。这是该 Heroicons 库的 NSGo 包，该库也提供 React、Vue、SwiftUI、Flutter 等版本。",
+		"zh-TW": "供 NSGo Go 應用程式使用的動畫 Heroicons 圖示，逐格繪製。這是該 Heroicons 函式庫的 NSGo 套件，該函式庫也提供 React、Vue、SwiftUI、Flutter 等版本。",
+		"ja": "NSGo の Go アプリ向けのアニメーション付き Heroicons。フレームごとに描画します。React、Vue、SwiftUI、Flutter などにも提供されている Heroicons ライブラリの NSGo パッケージです。",
+		"ko": "NSGo의 Go 앱을 위한 애니메이션 Heroicons. 프레임 단위로 그리며, React, Vue, SwiftUI, Flutter 등에도 제공되는 Heroicons 라이브러리의 NSGo 패키지입니다."
+	},
+	"repo": "Aniket-508/heroicons-animated",
+	"url": "https://github.com/Aniket-508/heroicons-animated",
+	"homepage": "https://heroicons-animated.com",
+	"screenshot": "heroicons-animated.webp",
+	"added": "2026-12-29T09:42:59Z"
+}
