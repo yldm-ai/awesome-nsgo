@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "wsl-manager",
+	"name": "WSL Manager",
+	"author": "jameingh",
+	"kind": "go",
+	"platforms": [
+		"win"
+	],
+	"group": "dev",
+	"url": "https://github.com/jameingh/wsl-manager",
+	"repo": "jameingh/wsl-manager",
+	"summary": {
+		"en": "Manage WSL 2 distributions, desktops and backups",
+		"zh-CN": "管理 WSL 2 发行版、桌面与备份",
+		"zh-TW": "管理 WSL 2 發行版、桌面與備份",
+		"ja": "WSL 2 の環境、デスクトップ、バックアップを管理",
+		"ko": "WSL 2 배포판, 데스크톱, 백업 관리"
+	},
+	"description": {
+		"en": "A Windows app that starts, stops, clones and removes WSL 2 distributions and runs nested Wayland desktop sessions with per-distribution resolution and D3D12 GPU acceleration settings. It also edits .wslconfig, exports backups and compacts VHDX disks. Written in Go with NSGo as a single executable for Windows 10 and 11.",
+		"zh-CN": "Windows 桌面应用，可启动、停止、克隆和删除 WSL 2 发行版，并运行嵌套的 Wayland 桌面会话，按发行版设置分辨率和 D3D12 GPU 加速。还能编辑 .wslconfig、导出备份、压缩 VHDX 磁盘。用 NSGo 以 Go 编写，是面向 Windows 10/11 的单个可执行文件。",
+		"zh-TW": "Windows 桌面應用程式，可啟動、停止、複製和刪除 WSL 2 發行版，並執行巢狀的 Wayland 桌面工作階段，依發行版設定解析度和 D3D12 GPU 加速。還能編輯 .wslconfig、匯出備份、壓縮 VHDX 磁碟。以 NSGo 用 Go 撰寫，是適用於 Windows 10/11 的單一執行檔。",
+		"ja": "WSL 2 のディストリビューションの起動、停止、複製、削除と、入れ子の Wayland デスクトップセッションの起動ができる Windows アプリです。解像度や D3D12 GPU アクセラレーションも設定できます。.wslconfig の編集、バックアップの書き出し、VHDX ディスクの圧縮にも対応します。NSGo を使って Go で書かれ、Windows 10/11 向けの単一の実行ファイルです。",
+		"ko": "WSL 2 배포판을 시작, 중지, 복제, 삭제하고 중첩 Wayland 데스크톱 세션을 실행하는 Windows 앱입니다. 배포판별로 해상도와 D3D12 GPU 가속을 설정할 수 있습니다. .wslconfig 편집, 백업 내보내기, VHDX 디스크 압축도 지원합니다. NSGo로 Go에서 작성했으며 Windows 10/11용 단일 실행 파일입니다."
+	},
+	"icon": {
+		"file": "wsl-manager.webp"
+	},
+	"screenshot": "wsl-manager.webp",
+	"added": "2026-12-30T09:27:05Z"
+}
