@@ -1,0 +1,33 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "govault-ch3n4y",
+	"name": "GoVault",
+	"author": "ch3n4y",
+	"kind": "go",
+	"group": "system",
+	"platforms": [
+		"mac",
+		"win"
+	],
+	"url": "https://github.com/ch3n4y/govault",
+	"repo": "ch3n4y/govault",
+	"summary": {
+		"en": "Desktop client for Vaultwarden and Bitwarden servers",
+		"zh-CN": "Bitwarden 兼容服务的桌面客户端",
+		"zh-TW": "Bitwarden 相容伺服器的桌面用戶端",
+		"ja": "Bitwarden 互換サーバー用デスクトップクライアント",
+		"ko": "Bitwarden 호환 서버용 데스크톱 클라이언트"
+	},
+	"description": {
+		"en": "A native desktop client for bitwarden.com and self-hosted Bitwarden or Vaultwarden servers, with an encrypted offline cache, Touch ID or Windows Hello unlock, local TOTP codes and Vault Health. It ships with gv, a command-line client that follows Bitwarden CLI commands. Written in Go with NSGo, it is released for macOS on Apple silicon and Windows x64.",
+		"zh-CN": "连接 Bitwarden 和 Vaultwarden 服务器的原生桌面客户端，支持加密离线缓存、Touch ID 或 Windows Hello 解锁和本地 TOTP 验证码，并附带兼容 Bitwarden CLI 的命令行工具 gv。用 NSGo 以 Go 编写，提供 macOS 和 Windows 版本。",
+		"zh-TW": "連接 Bitwarden 和 Vaultwarden 伺服器的原生桌面用戶端，支援加密離線快取、Touch ID 或 Windows Hello 解鎖和本機 TOTP 驗證碼，並附帶相容 Bitwarden CLI 的命令列工具 gv。以 NSGo 用 Go 撰寫，提供 macOS 和 Windows 版本。",
+		"ja": "Bitwarden と Vaultwarden のサーバーに接続するネイティブのデスクトップクライアントです。暗号化したオフラインキャッシュ、Touch ID や Windows Hello でのロック解除、ローカルでの TOTP コード生成に対応し、Bitwarden CLI 互換のコマンドラインクライアント gv も同梱します。NSGo を使って Go で書かれ、macOS と Windows 向けに配布されています。",
+		"ko": "Bitwarden과 Vaultwarden 서버에 연결하는 네이티브 데스크톱 클라이언트입니다. 암호화된 오프라인 캐시, Touch ID나 Windows Hello 잠금 해제, 로컬 TOTP 코드 생성을 지원하며, Bitwarden CLI와 호환되는 명령줄 클라이언트 gv가 함께 들어 있습니다. NSGo로 Go에서 작성했으며 macOS와 Windows용으로 배포됩니다."
+	},
+	"icon": {
+		"file": "govault-ch3n4y.webp"
+	},
+	"screenshot": "govault-ch3n4y.webp",
+	"added": "2027-01-02T09:16:20Z"
+}
